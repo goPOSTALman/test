@@ -1,0 +1,1260 @@
+Filename,DateTime,Level,PID,Module,Hostname,Body
+b2bfull,2025-11-14T12:07:15.256163-08:00,info,1346912,SIP.TRANSP.MSG,,"sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30;
+> Protocol: UDP
+> received from: 72.53.173.177:5060
+> received to:   72.53.173.177:1024
+> size: 1691 bytes
+INVITE sip:+19528732362@72.53.173.177:1024 SIP/2.0#015
+Record-Route: <sip:72.53.173.177;lr=on;ftag=a3ew7rac1c201e-L196-e28237515e5494c1>#015
+Via: SIP/2.0/UDP 72.53.173.177;branch=z9hG4bKfde1.f7ef04994bf1414c3235b9dc2a5560b3.0#015
+Via: SIP/2.0/UDP 172.28.32.11:5060;rport=5060;branch=z9hG4bK-1442401229-4ad93825dfbc3ef7#015
+Via: SIP/2.0/UDP 172.28.32.30:5070;branch=z9hG4bK-L196-572b35854ad031be#015
+Record-Route: <sip:172.28.32.11:5060;lr>#015
+From: ""TWIN CITIES,MN"" <sip:+16126766500@172.28.32.30:5070>;tag=a3ew7rac1c201e-L196-e28237515e5494c1#015
+To: <sip:+19528732362@172.28.32.11:5080;user=phone>#015
+Call-ID: L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30#015
+CSeq: 1 INVITE#015
+Contact: <sip:+16126766500@172.28.32.30:5070;alias=172.28.32.11~5060~1>#015
+Max-Forwards: 68#015
+User-Agent: AccessLine SIP Gateway/vco-2025.2.0#015
+Proxy-Require: privacy#015
+Supported: replaces,100rel,timer#015
+P-AL-Caller-Reputation: _#015
+P-AL-Trunk: hpbx097#015
+P-AL-GID: e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:2:0#015
+P-AL-LEID: 1428213#015
+Allow: INVITE, ACK, CANCEL, BYE, OPTIONS, UPDATE, REFER#015
+P-AL-StirShaken: attestation=A;origid=e673450e-7081-11eb-9439-0242ac130002#015
+Min-SE: 300#015
+Session-Expires: 300;refresher=uac#015
+Remote-Party-ID: ""TWIN CITIES,MN"" <sip:+16126766500@172.28.32.30:5070>;screen=yes;party=calling;id-type=subscriber;privacy=off#015
+RPID-Privacy: party=calling;id-type=subscriber;privacy=off#015
+Content-Type: application/sdp#015
+Content-Length: 290#015
+#015
+v=0#015
+o=+16126766500 349781526 1869651436 IN IP4 172.28.32.30#015
+s=SIP Call#015
+c=IN IP4 172.28.32.30#015
+t=0 0#015
+m=audio 30784 RTP/AVP 0 8 18 101#015
+a=rtpmap:0 PCMU/8000#015
+a=rtpmap:8 PCMA/8000#015
+a=rtpmap:18 G729/8000#015
+a=fmtp:18 annexb=no#015
+a=rtpmap:101 telephone-event/8000#015
+a=fmtp:101 0-15#015
+a=ptime:20#015"
+b2bfull,2025-11-14T12:07:15.256271-08:00,info,1346910,SIP.TRANSP.MSG,,"sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30;
+> Protocol: UDP
+> send from: 72.53.173.177:1024
+> send to:   72.53.173.177:5060
+> size: 772
+SIP/2.0 100 Trying#015
+Record-Route: <sip:72.53.173.177;lr=on;ftag=a3ew7rac1c201e-L196-e28237515e5494c1>#015
+Record-Route: <sip:172.28.32.11:5060;lr>#015
+Via: SIP/2.0/UDP 72.53.173.177;branch=z9hG4bKfde1.f7ef04994bf1414c3235b9dc2a5560b3.0#015
+Via: SIP/2.0/UDP 172.28.32.11:5060;rport=5060;branch=z9hG4bK-1442401229-4ad93825dfbc3ef7#015
+Via: SIP/2.0/UDP 172.28.32.30:5070;branch=z9hG4bK-L196-572b35854ad031be#015
+Call-ID: L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30#015
+CSeq: 1 INVITE#015
+From: ""TWIN CITIES,MN"" <sip:+16126766500@172.28.32.30:5070>;tag=a3ew7rac1c201e-L196-e28237515e5494c1#015
+To: <sip:+19528732362@172.28.32.11:5080;user=phone>#015
+Content-Length: 0#015
+Max-Forwards: 70#015
+Allow: INVITE,ACK,OPTIONS,BYE,CANCEL,REGISTER#015
+Contact: <sip:+19528732362@72.53.173.177:1024;user=phone>#015
+#015"
+b2bfull,2025-11-14T12:07:15.256393-08:00,info,1346910,CALL,,"signal_that_call_started: Send signal ""Call started"" to engine"
+b2bfull,2025-11-14T12:07:15.256428-08:00,info,1346910,UMSCTL.PKT,,"Sending {CALL_INFO : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; gid=; org_id=0; leid=; state=CS_STARTED; from=; from_dn=; from_device_id=; from_iacct=0; from_device_type=0; from_location=LOC_NONE; to=; to_dn=; to_device_id=; to_iacct=0; to_device_type=0; to_location=LOC_NONE; audio=0; reason=UNDETERMINED; call_type=0; x_feature=[call_type=0; spam_level=; hg_name=; hg_client_name=; ss_attestation=0; ss_orig_id=; ss_verified_caller=0; cc_autoanswer=false; unknown_params[]]; srtpp_jid=; diversion=[did=; display_name=; reason=; account_id=0]; from sip_call_id=; to sip_call_id=;}  to=""(all)"" cmd_id=fd8a4f91-1d6b-4d8d-8a35-78cca7f6d0d4;"
+b2bfull,2025-11-14T12:07:15.256488-08:00,info,1346910,CALL.FSM,,LEAVING STATE   : events::Start
+b2bfull,2025-11-14T12:07:15.256504-08:00,info,1346910,CALL.FSM,,"ENTER TRANSITION: events::Start::incoming_invite(sip::task_id tskid, const std::string& sip_call_id, sip::transaction_id txn_id, const sip::request_ptr& msg)"
+b2bfull,2025-11-14T12:07:15.256531-08:00,info,1346910,CALL,,fsm_init_and_start_routing: BEGIN: sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30; : transaction_id=1466417
+b2bfull,2025-11-14T12:07:15.256546-08:00,info,1346910,CALL,,fsm_init_and_start_routing: Request from provider 172.28.32.11
+b2bfull,2025-11-14T12:07:15.257009-08:00,notice,1346910,CALL,,"fsm_init_and_start_routing: [a out codec: - in codec: -/loc:/ext::0 accepted {(PCMU/0),(PCMA/8),(G729/18, annexb=no)}, rejected {}, , mode: STD, rtcp-fb: none,v out codec: - in codec: -/loc:/ext::0 accepted {}, rejected {}, , mode: STD, rtcp-fb: none], device type: pbx, faxing type: , late binding: 0; refer_detected=true; p_al_linkid="
+b2bfull,2025-11-14T12:07:15.257026-08:00,info,1346910,CALL,,"fsm_init_and_start_routing: Via SIP/2.0/UDP 172.28.32.11:5060;rport=5060;branch=z9hG4bK-1442401229-4ad93825dfbc3ef7, received INVITE from 172.28.32.11:5060"
+b2bfull,2025-11-14T12:07:15.257084-08:00,info,1346910,UMSCTL.PKT,,"Sending {MAKE_ROUTE_MESSAGE(RT_REGULAR) : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; from=+16126766500; from_dn=TWIN CITIES,MN; from_ip=172.28.32.11; from_leid=1428213; to=+19528732362; spam_tag=_; ss_attestation=A; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_org_id=; remote_party_id=+16126766500; extra_params=; is_c2c=false; c2c_params=[mode=C2C_CALL, i_account=0, pick_timeout=0, autoanswer=false]}  to=""(router)"" cmd_id=cc61a672-9576-4764-953f-6b8f9f2f5774;"
+b2bfull,2025-11-14T12:07:15.257141-08:00,info,1346910,CALL,,fsm_start_routing_timer: 
+b2bfull,2025-11-14T12:07:15.257157-08:00,info,1346910,CALL.FSM,,"EXIT TRANSITION : events::Start::incoming_invite(sip::task_id tskid, const std::string& sip_call_id, sip::transaction_id txn_id, const sip::request_ptr& msg)"
+b2bfull,2025-11-14T12:07:15.257172-08:00,info,1346910,CALL.FSM,,ENTER STATE     : events::Routing_right_0
+b2bfull,2025-11-14T12:07:15.257187-08:00,info,1346910,CALL,,"post_construct_init: started from incoming SIP task_id=1074225500;, sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30;"
+b2bfull,2025-11-14T12:07:15.257248-08:00,info,1346913,CALL,,set_processor: Attached processor #0
+b2bfull,2025-11-14T12:07:15.257263-08:00,info,1346913,CP,,add_call: the call is attached
+b2bfull,2025-11-14T12:07:15.257283-08:00,info,1346910,SIP.TRANSP.MSG,,"sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30;
+> Protocol: UDP
+> send from: 72.53.173.177:1024
+> send to:   72.53.173.177:5060
+> size: 836
+SIP/2.0 180 Ringing#015
+Record-Route: <sip:72.53.173.177;lr=on;ftag=a3ew7rac1c201e-L196-e28237515e5494c1>#015
+Record-Route: <sip:172.28.32.11:5060;lr>#015
+Via: SIP/2.0/UDP 72.53.173.177;branch=z9hG4bKfde1.f7ef04994bf1414c3235b9dc2a5560b3.0#015
+Via: SIP/2.0/UDP 172.28.32.11:5060;rport=5060;branch=z9hG4bK-1442401229-4ad93825dfbc3ef7#015
+Via: SIP/2.0/UDP 172.28.32.30:5070;branch=z9hG4bK-L196-572b35854ad031be#015
+Call-ID: L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30#015
+CSeq: 1 INVITE#015
+From: ""TWIN CITIES,MN"" <sip:+16126766500@172.28.32.30:5070>;tag=a3ew7rac1c201e-L196-e28237515e5494c1#015
+To: <sip:+19528732362@172.28.32.11:5080;user=phone>;tag=6d7b0224#015
+Content-Length: 0#015
+Max-Forwards: 70#015
+Allow: INVITE,ACK,OPTIONS,BYE,CANCEL,REGISTER#015
+Cisco-Guid: 1908add8-8b54-4ebc-a144-bf8b59bd438f#015
+Contact: <sip:+19528732362@72.53.173.177:1024;user=phone>#015
+#015"
+b2bfull,2025-11-14T12:07:15.272470-08:00,info,1346920,ENGINE,,"umsctl_route_ready: result=RR_SUCCESS(0), cmd_id=5cfbf2ff-87b3-4b72-b8f3-62fcee93b9b0"
+b2bfull,2025-11-14T12:07:15.272510-08:00,info,1346920,ENGINE,,move_call_to_processor_and_execute_cb: Removing call from processor #0
+b2bfull,2025-11-14T12:07:15.272584-08:00,info,1346913,CP,,release_call: the call was released from processor #0
+b2bfull,2025-11-14T12:07:15.273144-08:00,info,1346910,ENGINE,,attach_call_to_processor_and_execute_cb: Attaching is finished. Sending callback function to the call.
+b2bfull,2025-11-14T12:07:15.273230-08:00,info,1346916,CALL,,set_processor: Attached processor #3
+b2bfull,2025-11-14T12:07:15.273287-08:00,info,1346916,CP,,add_call: the call is attached
+b2bfull,2025-11-14T12:07:15.273345-08:00,info,1346916,CALL,,on_routing_received: BEGIN
+b2bfull,2025-11-14T12:07:15.273401-08:00,info,1346916,CALL,,"log_routing_ways: {
+REGULAR CALL
+ 911: [uid=, email=(0), sms=(0), phone_id=0, phone_desk_id=0, phone_port_id=0, notification_id=0]
+extra: 
+routes: 1
+-
+id=71bbf1a3-16b6-436b-b9cb-cd9be6fb85b0; group=0
+sip: ep=127.0.0.1:5085{UDP}; from=+16126766500; from_dn=[SPAM]TWIN CITIES,MN; to=a77965685; to_dn=FourPointO; p_asserted_identity=; p_al_tn=; p_al_linkid=; x_charge_info=; ss_attestation=A; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_org_id=
+hist: leid=1428213
+ from num=+16126766500; dn=[SPAM]TWIN CITIES,MN; iaccount=0; device=; dt=PSTN
+ to num=+19528732362; dn=FourPointO; iaccount=21468; device=a77965685; dt=HuntGroup; ss_attestation=A; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; orgid=1162
+ctrl: expires=30; maxc (from=0, to=0); cr (from=No, to=No); paging_type (from=Unknown, to=); dtmf_suffix=; srtp_enabled (from=0, to=0); transcript_enabled (from=0, to=0); faxing_type (from=, to=); languages: (from=, to=en-US, main=en-US); country_ids: (from=1, to=1); playlist_ids: (from=972, to=972);
+ caller_verified=verified; spam_level=spam; x_feature: (call_type=regular, hg_name=, unknown_params:[original_to_account_id:21468,original_to_did:+19528732362,original_to_dn:FourPointO]); diversion: (did=, display name=, reason=, account_id=0)
+} seq=1; last=true;"
+b2bfull,2025-11-14T12:07:15.273431-08:00,info,1346916,CALL.FSM,,LEAVING STATE   : events::Routing_right_0
+b2bfull,2025-11-14T12:07:15.273485-08:00,info,1346916,CALL.FSM,,ENTER TRANSITION: events::Routing_right_0::routing_ready(const std::shared_ptr<routing_ways>& rws)
+b2bfull,2025-11-14T12:07:15.273513-08:00,info,1346916,CALL,,fsm_stop_routing_timer: 
+b2bfull,2025-11-14T12:07:15.273541-08:00,info,1346916,CALL,,fsm_create_srtpp_session: BEGIN
+b2bfull,2025-11-14T12:07:15.273594-08:00,info,1346916,UMSCTL.PKT,,"Sending {SESSION_CREATE_MESSAGE : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; b2bua_jid=; hpbx_addrs=72.53.173.177; remote_addr=172.28.32.30; remote_port=30784; remote_port_v=0; rtcp_mux=false; rtcp_mux_v=false; mode=SM_RTP; mode_v=SM_RTP; nack_supported=false; nack_supported_v=false; peer=PEER [device_type=6; use_late_binding=false]; dtls=<empty>; dtls_v=<empty>; srtp=<empty>; srtp_v=<empty>}  to=""(srtpp)"" cmd_id=108e3c91-76e6-4e80-be48-685edfbcf336;"
+b2bfull,2025-11-14T12:07:15.273687-08:00,info,1346916,CALL,,fsm_create_srtpp_session: END
+b2bfull,2025-11-14T12:07:15.273741-08:00,info,1346916,CALL.FSM,,EXIT TRANSITION : events::Routing_right_0::routing_ready(const std::shared_ptr<routing_ways>& rws)
+b2bfull,2025-11-14T12:07:15.273768-08:00,info,1346916,CALL.FSM,,ENTER STATE     : events::New_session
+b2bfull,2025-11-14T12:07:15.274960-08:00,info,1346920,ENGINE,,umsctl_handler: srtpp: SESSION_CREATE_RESULT_MESSAGE : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; addr=72.53.173.177; addr_ext=72.53.173.177; left_port=52606; right_port=52608; left_port_v=52610; right_port_v=52612; fqdn=hpbx097-1.va.telecomsvc.com; fingerprint=sha-256 57:CE:DF:DD:FB:AD:14:FF:03:71:5C:4E:64:2B:6F:34:01:A0:25:63:69:4D:5E:8E:A3:08:1B:E0:AC:B2:44:D4 id=108e3c91-76e6-4e80-be48-685edfbcf336
+b2bfull,2025-11-14T12:07:15.274991-08:00,info,1346916,CALL.FSM,,LEAVING STATE   : events::New_session
+b2bfull,2025-11-14T12:07:15.275013-08:00,info,1346916,CALL.FSM,,"ENTER TRANSITION: events::New_session::srtpp_session_create_result(const std::string& addr, const std::string& addr_ext, unsigned int port_l, unsigned int port_r, unsigned int port_l_v, unsigned int port_r_v, const std::string& fqdn, const std::string& fingerprint, const umsctl::jid& srtpp_jid)"
+b2bfull,2025-11-14T12:07:15.275030-08:00,info,1346916,CALL,,fsm_update_rtp_session_data: 
+b2bfull,2025-11-14T12:07:15.275058-08:00,info,1346916,CALL,,fsm_execute_rws: BEGIN
+b2bfull,2025-11-14T12:07:15.275103-08:00,info,1346916,CALL,,fsm_execute_rws: END
+b2bfull,2025-11-14T12:07:15.275164-08:00,info,1346916,CALL.FSM,,"EXIT TRANSITION : events::New_session::srtpp_session_create_result(const std::string& addr, const std::string& addr_ext, unsigned int port_l, unsigned int port_r, unsigned int port_l_v, unsigned int port_r_v, const std::string& fqdn, const std::string& fingerprint, const umsctl::jid& srtpp_jid)"
+b2bfull,2025-11-14T12:07:15.275188-08:00,info,1346916,CALL.FSM,,ENTER STATE     : events::Exec_rws
+b2bfull,2025-11-14T12:07:15.275209-08:00,info,1346916,CALL.FSM,,LEAVING STATE   : events::Exec_rws
+b2bfull,2025-11-14T12:07:15.275230-08:00,info,1346916,CALL.FSM,,ENTER TRANSITION: events::Exec_rws::routing_call(const std::shared_ptr<routing_ways>& rws)
+b2bfull,2025-11-14T12:07:15.275250-08:00,info,1346916,CALL,,"fsm_start_new_leg: BEGIN. FSM state: events::Exec_rws/call_mode: regular, ""+16126766500"" => ""+19528732362"", router: 0-1, srtpp(ports: [a: 52606, v: 52610]/[a: 52608, v: 52612]), l(task_id=1074225500;, cnam: TWIN CITIES,MN, rtp: [a out codec: - in codec: -/loc:72.53.173.177/ext:72.53.173.177:52606 accepted {(PCMU/0),(PCMA/8),(G729/18, annexb=no)}, rejected {}, , mode: STD, rtcp-fb: none,v out codec: - in codec: -/loc:72.53.173.177/ext:72.53.173.177:52610 accepted {}, rejected {}, , mode: STD, rtcp-fb: none], device type: PSTN, faxing type: , late binding: 0), r: none,  state: none; m_agent_customer_swapped=0"
+b2bfull,2025-11-14T12:07:15.275268-08:00,info,1346916,CALL,,fsm_start_new_leg:  rws = 0x7f46c4261d98
+b2bfull,2025-11-14T12:07:15.275288-08:00,info,1346916,CALL,,fsm_start_new_leg: For route +16126766500 => a77965685
+b2bfull,2025-11-14T12:07:15.275308-08:00,info,1346916,CALL,,fsm_start_new_leg: For route +16126766500 => a77965685 allowed trans-coding type: NONE
+b2bfull,2025-11-14T12:07:15.275358-08:00,info,1346916,UMSCTL.SIP.LIB,,Trying to create new INVITE client task call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va;
+b2bfull,2025-11-14T12:07:15.275385-08:00,info,1346916,ENGINE,,create_umsctl_invites: Starting outgoing INVITE (huntgroup). leg_id=1 SIP task_id=2147562682;/sip_call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va;
+b2bfull,2025-11-14T12:07:15.275410-08:00,info,1346916,UMSCTL.SIP.LIB,,prepare_invite: call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va; task_id=2147562682; state: OutCallingPrepared transaction: 157024
+b2bfull,2025-11-14T12:07:15.275437-08:00,info,1346916,UMSCTL.SIP.LIB,,send_prepared_invite: call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va; task_id=2147562682;
+b2bfull,2025-11-14T12:07:15.275458-08:00,info,1346916,UMSCTL.SIP.LIB,,send_prepared_invite: call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va; task_id=2147562682; state: OutCallingPrepared transaction: 157024
+b2bfull,2025-11-14T12:07:15.275475-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_START_MESSAGE : call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va; transaction_id=157024; cisco_guid=1908add8-8b54-4ebc-a144-bf8b59bd438f; from=sip:+16126766500@hpbx097.telecomsvc.com; from_dn=[SPAM]TWIN CITIES,MN; to=sip:a77965685@hpbx097.telecomsvc.com; content=[type=application; sub_type= sdp; body= v=0#015
+o=- 1 1 IN IP4 72.53.173.177#015
+s=SIP call#015
+c=IN IP4 72.53.173.177#015
+t=0 0#015
+a=sendrecv#015
+m=audio 52608 RTP/AVP 0 8 18 101#015
+a=rtpmap:0 PCMU/8000#015
+a=rtpmap:8 PCMA/8000#015
+a=rtpmap:18 G729/8000#015
+a=fmtp:18 annexb=no#015
+a=rtpmap:101 telephone-event/8000#015
+a=ptime:20#015
+a=sendrecv#015
+]}  to=""(hg)"" cmd_id=8b39ef4a-71c8-4946-b0ab-65ac1595f9ad;"
+b2bfull,2025-11-14T12:07:15.275496-08:00,info,1346916,CALL,,fsm_start_new_leg: Total processed 1 route(s)
+b2bfull,2025-11-14T12:07:15.275516-08:00,info,1346916,CALL,,fsm_start_new_leg: Expiration time is 30s
+b2bfull,2025-11-14T12:07:15.275536-08:00,info,1346916,CALL,,"fsm_start_new_leg: END. FSM state: events::Exec_rws/call_mode: regular, ""+16126766500"" => ""+19528732362"", router: 0-1, srtpp(ports: [a: 52606, v: 52610]/[a: 52608, v: 52612]), l(task_id=1074225500;, cnam: TWIN CITIES,MN, rtp: [a out codec: - in codec: -/loc:72.53.173.177/ext:72.53.173.177:52606 accepted {(PCMU/0),(PCMA/8),(G729/18, annexb=no)}, rejected {}, , mode: STD, rtcp-fb: none,v out codec: - in codec: -/loc:72.53.173.177/ext:72.53.173.177:52610 accepted {}, rejected {}, , mode: STD, rtcp-fb: none], device type: PSTN, faxing type: , late binding: 0), r: none,  state: none; m_agent_customer_swapped=0"
+b2bfull,2025-11-14T12:07:15.275553-08:00,info,1346916,CALL.FSM,,EXIT TRANSITION : events::Exec_rws::routing_call(const std::shared_ptr<routing_ways>& rws)
+b2bfull,2025-11-14T12:07:15.275573-08:00,info,1346916,CALL.FSM,,ENTER STATE     : events::Calling_right
+b2bfull,2025-11-14T12:07:15.275593-08:00,info,1346916,CALL.FSM,,LEAVING STATE   : events::Calling_right
+b2bfull,2025-11-14T12:07:15.275609-08:00,info,1346916,CALL.FSM,,ENTER TRANSITION: events::Calling_right::sip_invite_created(const outgoing_task_info_list_ptr& task_list)
+b2bfull,2025-11-14T12:07:15.275625-08:00,info,1346916,CALL,,fsm_store_outgoing_task: BEGIN
+b2bfull,2025-11-14T12:07:15.275642-08:00,info,1346916,CALL,,"fsm_store_outgoing_task: leg_id=1, SIP task_id=2147562682; sip_call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va;"
+b2bfull,2025-11-14T12:07:15.275657-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_INFO : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; gid=e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:3:1; org_id=1162; leid=1428213; state=CS_CALLING; from=+16126766500; from_dn=[SPAM]TWIN CITIES,MN; from_device_id=; from_iacct=0; from_device_type=6; from_location=LOC_EXTERNAL; to=+19528732362; to_dn=FourPointO; to_device_id=a77965685; to_iacct=21468; to_device_type=5; to_location=LOC_INTERNAL; audio=-1; reason=UNDETERMINED; call_type=0; x_feature=[call_type=0; spam_level=spam; hg_name=; hg_client_name=; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified_caller=1; cc_autoanswer=false; unknown_params[original_to_dn:FourPointO,original_to_did:+19528732362,original_to_account_id:21468]]; srtpp_jid=srtpp; diversion=[did=; display_name=; reason=; account_id=0]; from sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30; to sip_call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va;}  to=""(all)"" cmd_id=8810e02b-2e8b-47e7-a2d0-0546feebf08c;"
+b2bfull,2025-11-14T12:07:15.275673-08:00,info,1346916,CALL,,fsm_store_outgoing_task: END
+b2bfull,2025-11-14T12:07:15.275687-08:00,info,1346916,CALL.FSM,,EXIT TRANSITION : events::Calling_right::sip_invite_created(const outgoing_task_info_list_ptr& task_list)
+b2bfull,2025-11-14T12:07:15.275701-08:00,info,1346916,CALL.FSM,,ENTER STATE     : events::Calling_right
+b2bfull,2025-11-14T12:07:15.278281-08:00,info,1346920,UMSCTL.PKT,,Processing message CALL_RING_MESSAGE : call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va; transaction_id=157024 from: hg cmd_id=d9dff260-b2e0-4bc0-b153-a311842d865c;
+b2bfull,2025-11-14T12:07:15.278296-08:00,info,1346920,UMSCTL.SIP.LIB,,on_call_ring_event: call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va; from: hg cmd_id=d9dff260-b2e0-4bc0-b153-a311842d865c;
+b2bfull,2025-11-14T12:07:15.278311-08:00,info,1346920,UMSCTL.SIP.LIB,,call_ring: call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va; task_id=2147562682; state: OutCalling transaction: 157024
+b2bfull,2025-11-14T12:07:15.278356-08:00,info,1346920,UMSCTL.SIP.MSG,,"sip_call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va;
+> received from: hg
+> size: 83
+SIP/2.0 180 Ringing#015
+Call-ID: 9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va#015
+#015"
+b2bfull,2025-11-14T12:07:15.278401-08:00,info,1346920,UMSCTL.PKT,,Processing message CALL_ANSWER_MESSAGE : call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va; transaction_id=157024; content=[type=application; sub_type= sdp; body= v=0#015#012o=- 1763150835 300 IN IP4 72.53.173.177#015#012s=SIP call#015#012c=IN IP4 72.53.173.177#015#012t=0 0#015#012a=sendrecv#015#012m=audio 10562 RTP/AVP 0#015#012a=rtpmap:0 PCMU/8000#015#012a=ptime:20#015#012a=sendrecv#015#012] from: hg cmd_id=d17a1a4a-bb06-47cc-800d-2d2b027f3a93;
+b2bfull,2025-11-14T12:07:15.278422-08:00,info,1346920,UMSCTL.SIP.LIB,,on_call_answer_event: call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va; from: hg cmd_id=d17a1a4a-bb06-47cc-800d-2d2b027f3a93;
+b2bfull,2025-11-14T12:07:15.278440-08:00,info,1346920,UMSCTL.SIP.LIB,,call_answer: call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va; task_id=2147562682; state: Established transaction: 0
+b2bfull,2025-11-14T12:07:15.278457-08:00,info,1346920,UMSCTL.SIP.MSG,,"sip_call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va;
+> received from: hg
+> size: 302
+SIP/2.0 200 OK#015
+Content-Type: application/sdp#015
+Content-Length: 172#015
+Call-ID: 9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va#015
+#015
+v=0#015
+o=- 1763150835 300 IN IP4 72.53.173.177#015
+s=SIP call#015
+c=IN IP4 72.53.173.177#015
+t=0 0#015
+a=sendrecv#015
+m=audio 10562 RTP/AVP 0#015
+a=rtpmap:0 PCMU/8000#015
+a=ptime:20#015
+a=sendrecv#015"
+b2bfull,2025-11-14T12:07:15.278493-08:00,info,1346916,CALL,,on_sip_180_ringing: task_id=2147562682; code: 180(Ringing)
+b2bfull,2025-11-14T12:07:15.278535-08:00,info,1346916,CALL.FSM,,LEAVING STATE   : events::Calling_right
+b2bfull,2025-11-14T12:07:15.278556-08:00,info,1346916,CALL.FSM,,"ENTER TRANSITION: events::Calling_right::call_ring(sip::task_id task_id, sip::transaction_id txn_id, const sip::response_ptr& msg)"
+b2bfull,2025-11-14T12:07:15.278593-08:00,info,1346916,CALL,,fsm_mark_sip_task_as_answered: 
+b2bfull,2025-11-14T12:07:15.278615-08:00,info,1346916,CALL,,fsm_translate_18x_to_left_leg: BEGIN
+b2bfull,2025-11-14T12:07:15.278636-08:00,info,1346916,CALL.FSM,,"EXIT TRANSITION : events::Calling_right::call_ring(sip::task_id task_id, sip::transaction_id txn_id, const sip::response_ptr& msg)"
+b2bfull,2025-11-14T12:07:15.278663-08:00,info,1346916,CALL.FSM,,ENTER STATE     : events::Calling_right
+b2bfull,2025-11-14T12:07:15.278689-08:00,info,1346916,CALL,,on_sip_200_ok: task_id=2147562682; code: 200(OK)
+b2bfull,2025-11-14T12:07:15.278714-08:00,info,1346916,CALL.FSM,,LEAVING STATE   : events::Calling_right
+b2bfull,2025-11-14T12:07:15.278763-08:00,info,1346916,CALL.FSM,,"ENTER TRANSITION: events::Calling_right::sip_200ok(sip::task_id task_id, sip::transaction_id txn_id, const sip::response_ptr& msg)"
+b2bfull,2025-11-14T12:07:15.278783-08:00,info,1346916,CALL,,fsm_commit_right_leg: task_id = 2147562682
+b2bfull,2025-11-14T12:07:15.278799-08:00,info,1346910,SIP.TRANSP.MSG,,"sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30;
+> Protocol: UDP
+> send from: 72.53.173.177:1024
+> send to:   72.53.173.177:5060
+> size: 836
+SIP/2.0 180 Ringing#015
+Record-Route: <sip:72.53.173.177;lr=on;ftag=a3ew7rac1c201e-L196-e28237515e5494c1>#015
+Record-Route: <sip:172.28.32.11:5060;lr>#015
+Via: SIP/2.0/UDP 72.53.173.177;branch=z9hG4bKfde1.f7ef04994bf1414c3235b9dc2a5560b3.0#015
+Via: SIP/2.0/UDP 172.28.32.11:5060;rport=5060;branch=z9hG4bK-1442401229-4ad93825dfbc3ef7#015
+Via: SIP/2.0/UDP 172.28.32.30:5070;branch=z9hG4bK-L196-572b35854ad031be#015
+Call-ID: L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30#015
+CSeq: 1 INVITE#015
+From: ""TWIN CITIES,MN"" <sip:+16126766500@172.28.32.30:5070>;tag=a3ew7rac1c201e-L196-e28237515e5494c1#015
+To: <sip:+19528732362@172.28.32.11:5080;user=phone>;tag=6d7b0224#015
+Content-Length: 0#015
+Max-Forwards: 70#015
+Allow: INVITE,ACK,OPTIONS,BYE,CANCEL,REGISTER#015
+Cisco-Guid: 1908add8-8b54-4ebc-a144-bf8b59bd438f#015
+Contact: <sip:+19528732362@72.53.173.177:1024;user=phone>#015
+#015"
+b2bfull,2025-11-14T12:07:15.278860-08:00,info,1346916,CALL,,clear_in_progress: BEGIN
+b2bfull,2025-11-14T12:07:15.278875-08:00,info,1346916,CALL,,clear_in_progress: END
+b2bfull,2025-11-14T12:07:15.278913-08:00,info,1346916,CALL,,on_leg_200_ok_received: device_type: HuntGroup; last_200_ok_payload: 0
+b2bfull,2025-11-14T12:07:15.278933-08:00,info,1346916,CALL,,"fsm_commit_right_leg: [a out codec: (PCMU/0) in codec: (PCMU/0)/loc:72.53.173.177/ext:72.53.173.177:52608 accepted {(PCMU/0)}, rejected {}, , mode: STD, rtcp-fb: none,v out codec: - in codec: -/loc:72.53.173.177/ext:72.53.173.177:52612 accepted {}, rejected {}, , mode: STD, rtcp-fb: none], device type: HuntGroup, faxing type: , late binding: 0; refer_detected=false"
+b2bfull,2025-11-14T12:07:15.278955-08:00,info,1346916,UMSCTL.PKT,,"Sending {SET_PEER_ADDRESS_MESSAGE : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; leg_number=1; from_another_farm=false; remote_addr=72.53.173.177; remote_port=10562; remote_port_v=0; rtcp_mux=false; rtcp_mux_v=false; mode=SM_RTP; mode_v=SM_RTP; nack_supported=false; nack_supported_v=false; peer=PEER [device_type=5; use_late_binding=false]; dtls=<empty>; dtls_v=<empty>; srtp=<empty>; srtp_v=<empty>}  to=""(srtpp)"" cmd_id=dc1ad7b8-bb64-42ca-9deb-2578a6275ef3;"
+b2bfull,2025-11-14T12:07:15.278993-08:00,info,1346916,CALL,,"fsm_commit_right_leg: END. FSM state: events::Calling_right/call_mode: regular, ""+16126766500"" => ""+19528732362"", router: 0-1, srtpp(ports: [a: 52606, v: 52610]/[a: 52608, v: 52612]), l(task_id=1074225500;, cnam: TWIN CITIES,MN, rtp: [a out codec: - in codec: -/loc:72.53.173.177/ext:72.53.173.177:52606 accepted {(PCMU/0),(PCMA/8),(G729/18, annexb=no)}, rejected {}, , mode: STD, rtcp-fb: none,v out codec: - in codec: -/loc:72.53.173.177/ext:72.53.173.177:52610 accepted {}, rejected {}, , mode: STD, rtcp-fb: none], device type: PSTN, faxing type: , late binding: 0), r(task_id=2147562682;, cnam: , rtp: [a out codec: (PCMU/0) in codec: (PCMU/0)/loc:72.53.173.177/ext:72.53.173.177:52608 accepted {(PCMU/0)}, rejected {}, , mode: STD, rtcp-fb: none,v out codec: - in codec: -/loc:72.53.173.177/ext:72.53.173.177:52612 accepted {}, rejected {}, , mode: STD, rtcp-fb: none], device type: HuntGroup, faxing type: , late binding: 0),  state: sip_call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va, left_sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30, leid: 1428213, org_id: 1162, from(dn:[SPAM]TWIN CITIES,MN,num:+16126766500,dev:/PSTN,acct:0,p_al_linkid:), to(dn:FourPointO,num:+19528732362,dev:a77965685/HuntGroup,acct:21468,p_al_linkid:), location(left:external,right:internal), language(left:,right:en-US,org:en-US), call_type=regular_call, hg_xfer_account=0, start: 2025-Nov-14 20:07:15, connect: not-a-date-time, diversion: [did: , display name: , reason: , account_id: 0]; m_agent_customer_swapped=0"
+b2bfull,2025-11-14T12:07:15.279014-08:00,info,1346916,CALL,,fsm_complete_call: BEGIN
+b2bfull,2025-11-14T12:07:15.279029-08:00,info,1346916,CALL,,"check_legs_payloads: [a: -/-, v: -/-], [a: (PCMU/0)/(PCMU/0), v: -/-]"
+b2bfull,2025-11-14T12:07:15.279048-08:00,info,1346916,CALL,,"check_legs_payloads: left: active, right: established, allowed transcoding type: NONE"
+b2bfull,2025-11-14T12:07:15.279069-08:00,info,1346916,CALL,,"check_legs_payloads_ae: answering left leg with payloads [a: (PCMU/0)/(PCMU/0), v: -/-]"
+b2bfull,2025-11-14T12:07:15.279160-08:00,info,1346916,CALL,,check_trans_call: Checking call's trans-coding state
+b2bfull,2025-11-14T12:07:15.279181-08:00,info,1346916,CALL,,"check_trans_call: No trans-coding related changes are required:0/0:false:,-1/:-1"
+b2bfull,2025-11-14T12:07:15.279202-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_PARAMS_MESSAGE : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; sip_call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va; org_id=1162; i_account_1=0; i_account_2=21468; dn_1=[SPAM]TWIN CITIES,MN; dn_2=FourPointO; number_1=+16126766500; number_2=+19528732362; dt_1=6; dt_2=5; cra_1=CR_NO; cra_2=CR_NO; recording_in_process_1=false; recording_in_process_2=false; transcription_enabled_1=false; transcription_enabled_2=false; stereo_cr=true; dtmf_suffix=; left_is_incoming=false; right_is_incoming=true; left_codec=(pt=0; dcn=<empty>; config=<empty>/<empty>); right_codec=(pt=0; dcn=<empty>; config=<empty>/<empty>); left_payload_v=-1; right_payload_v=-1; dynamic_codec_name_v=; transcoding_enabled=false; play_gcrb=false; language_1=; language_2=en-US; org_language=en-US; country_id_1=1; country_id_2=1; playlist_id_1=972; playlist_id_2=972; no_moh_1=false; no_moh_2=false; hg_xfer_data=HG TRANSFER: [i_account=0; rec_enabled=false; rwt_enabled=false; transcript_enabled=false; is_ccl=false; language=]}  to=""(srtpp)"" cmd_id=e61c0673-4207-41b4-a703-fdad56238c85;"
+b2bfull,2025-11-14T12:07:15.279222-08:00,info,1346916,CALL,,on_codec_negotiated: BEGIN
+b2bfull,2025-11-14T12:07:15.279237-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_INFO : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; gid=e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:3:1; org_id=1162; leid=1428213; state=CS_ESTABLISHED; from=+16126766500; from_dn=[SPAM]TWIN CITIES,MN; from_device_id=; from_iacct=0; from_device_type=6; from_location=LOC_EXTERNAL; to=+19528732362; to_dn=FourPointO; to_device_id=a77965685; to_iacct=21468; to_device_type=5; to_location=LOC_INTERNAL; audio=0; reason=UNDETERMINED; call_type=0; x_feature=[call_type=0; spam_level=spam; hg_name=; hg_client_name=; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified_caller=1; cc_autoanswer=false; unknown_params[original_to_dn:FourPointO,original_to_did:+19528732362,original_to_account_id:21468]]; srtpp_jid=srtpp; diversion=[did=; display_name=; reason=; account_id=0]; from sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30; to sip_call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va;}  to=""(all)"" cmd_id=9671cded-ecbb-4ae0-83e5-4052b107ce81;"
+b2bfull,2025-11-14T12:07:15.279257-08:00,info,1346910,SIP.TRANSP.MSG,,"sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30;
+> Protocol: UDP
+> send from: 72.53.173.177:1024
+> send to:   72.53.173.177:5060
+> size: 1064
+SIP/2.0 200 OK#015
+Record-Route: <sip:72.53.173.177;lr=on;ftag=a3ew7rac1c201e-L196-e28237515e5494c1>#015
+Record-Route: <sip:172.28.32.11:5060;lr>#015
+Via: SIP/2.0/UDP 72.53.173.177;branch=z9hG4bKfde1.f7ef04994bf1414c3235b9dc2a5560b3.0#015
+Via: SIP/2.0/UDP 172.28.32.11:5060;rport=5060;branch=z9hG4bK-1442401229-4ad93825dfbc3ef7#015
+Via: SIP/2.0/UDP 172.28.32.30:5070;branch=z9hG4bK-L196-572b35854ad031be#015
+Call-ID: L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30#015
+CSeq: 1 INVITE#015
+From: ""TWIN CITIES,MN"" <sip:+16126766500@172.28.32.30:5070>;tag=a3ew7rac1c201e-L196-e28237515e5494c1#015
+To: <sip:+19528732362@172.28.32.11:5080;user=phone>;tag=6d7b0224#015
+Content-Length: 200#015
+Max-Forwards: 70#015
+Allow: INVITE,ACK,OPTIONS,BYE,CANCEL,REGISTER#015
+Cisco-Guid: 1908add8-8b54-4ebc-a144-bf8b59bd438f#015
+Content-Type: application/sdp#015
+Contact: <sip:+19528732362@72.53.173.177:1024;user=phone>#015
+#015
+v=0#015
+o=- 1 1 IN IP4 72.53.173.177#015
+s=SIP call#015
+c=IN IP4 72.53.173.177#015
+t=0 0#015
+a=sendrecv#015
+m=audio 52606 RTP/AVP 0 101#015
+a=rtpmap:0 PCMU/8000#015
+a=rtpmap:101 telephone-event/8000#015
+a=ptime:20#015
+a=sendrecv#015"
+b2bfull,2025-11-14T12:07:15.279283-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_HISTORY_DATA_MESSAGE : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; call_gid=e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:3:1; linked_call_id=; org_id=1162; org_leid=1428213; state=CS_ESTABLISHED; is_video=false; from=[USER_DATA : sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30; number=+16126766500; dn=[SPAM]TWIN CITIES,MN; acct_id=0; device_id=; device_type=6; sip_user_agent=AccessLine SIP Gateway/vco-2025.2.0]; to=[USER_DATA : sip_call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va; number=+19528732362; dn=FourPointO; acct_id=21468; device_id=a77965685; device_type=5; sip_user_agent=]; start_time=2025-11-14T20:07:15Z; connect_time=2025-11-14T20:07:15Z; finish_time=2025-11-14T20:07:15Z; duration=0; reason=UNDETERMINED; hg_xfer_account=0; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified=1; ss_org_id=; spam_level=spam; call_type=0; diversion=[did=; display_name=; reason=; account_id=0]; x_feature=[call_type=0; spam_level=spam; hg_name=; hg_client_name=; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified_caller=1; cc_autoanswer=false; unknown_params[]]}  to=""(historian)"" cmd_id=0490e9de-e7c1-42c2-be14-fe835991cdb1;"
+b2bfull,2025-11-14T12:07:15.279303-08:00,info,1346916,CALL,,on_codec_negotiated: END
+b2bfull,2025-11-14T12:07:15.279432-08:00,info,1346916,CALL,,"fsm_complete_call: END. FSM state: events::Calling_right/call_mode: regular, ""+16126766500"" => ""+19528732362"", router: 0-1, srtpp(ports: [a: 52606, v: 52610]/[a: 52608, v: 52612]), l(task_id=1074225500;, cnam: TWIN CITIES,MN, rtp: [a out codec: (PCMU/0) in codec: (PCMU/0)/loc:72.53.173.177/ext:72.53.173.177:52606 accepted {(PCMU/0),(PCMA/8),(G729/18, annexb=no)}, rejected {}, , mode: STD, rtcp-fb: none,v out codec: - in codec: -/loc:72.53.173.177/ext:72.53.173.177:52610 accepted {}, rejected {}, , mode: STD, rtcp-fb: none], device type: PSTN, faxing type: , late binding: 0), r(task_id=2147562682;, cnam: , rtp: [a out codec: (PCMU/0) in codec: (PCMU/0)/loc:72.53.173.177/ext:72.53.173.177:52608 accepted {(PCMU/0)}, rejected {}, , mode: STD, rtcp-fb: none,v out codec: - in codec: -/loc:72.53.173.177/ext:72.53.173.177:52612 accepted {}, rejected {}, , mode: STD, rtcp-fb: none], device type: HuntGroup, faxing type: , late binding: 0),  state: sip_call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va, left_sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30, leid: 1428213, org_id: 1162, from(dn:[SPAM]TWIN CITIES,MN,num:+16126766500,dev:/PSTN,acct:0,p_al_linkid:), to(dn:FourPointO,num:+19528732362,dev:a77965685/HuntGroup,acct:21468,p_al_linkid:), location(left:external,right:internal), language(left:,right:en-US,org:en-US), call_type=regular_call, hg_xfer_account=0, start: 2025-Nov-14 20:07:15, connect: 2025-Nov-14 20:07:15, diversion: [did: , display name: , reason: , account_id: 0]; m_agent_customer_swapped=0"
+b2bfull,2025-11-14T12:07:15.279454-08:00,info,1346916,CALL.FSM,,"EXIT TRANSITION : events::Calling_right::sip_200ok(sip::task_id task_id, sip::transaction_id txn_id, const sip::response_ptr& msg)"
+b2bfull,2025-11-14T12:07:15.279474-08:00,info,1346916,CALL.FSM,,ENTER STATE     : events::Established
+b2bfull,2025-11-14T12:07:15.284328-08:00,info,1346920,ENGINE,,"umsctl_handler: hg: HG_TRANSFER_AGENT_CALL_MESSAGE : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; hg_device_id=a77965685; hg_account_id=21468; is_call_center=false; hg_language=en-US; timeout=0; enable_recording=false; enable_rwt=false; enable_transcript=false; agents=21478,21480,21482,47120; agent_timeouts=0,0,0,0 id=0ee550a4-0f0c-48d7-8081-a69c8eafa1f9"
+b2bfull,2025-11-14T12:07:15.284344-08:00,info,1346916,CALL.FSM,,LEAVING STATE   : events::Established
+b2bfull,2025-11-14T12:07:15.284366-08:00,info,1346916,CALL,,fsm_transfer_checker: BEGIN
+b2bfull,2025-11-14T12:07:15.284395-08:00,info,1346916,CALL,,fsm_transfer_checker: UMSCTL cmd #0ee550a4-0f0c-48d7-8081-a69c8eafa1f9
+b2bfull,2025-11-14T12:07:15.284420-08:00,info,1346916,CALL,,fsm_transfer_checker: END
+b2bfull,2025-11-14T12:07:15.284448-08:00,info,1346916,CALL.FSM,,ENTER TRANSITION: events::Established::transfer(const event_transfer& event)
+b2bfull,2025-11-14T12:07:15.284470-08:00,info,1346916,CALL,,fsm_start_xfer_routing: BEGIN
+b2bfull,2025-11-14T12:07:15.284492-08:00,info,1346916,UMSCTL.PKT,,"Sending {MAKE_ROUTE_MESSAGE(RT_HG_AGENT) : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f;; route_id=71bbf1a3-16b6-436b-b9cb-cd9be6fb85b0; hg_device_id=a77965685; call_timeout=0; agents=21478,21480,21482,47120; agent_timeouts=0,0,0,0}  to=""(router)"" cmd_id=1fc92ff0-dc71-4b9c-806f-ca317a6445a9;"
+b2bfull,2025-11-14T12:07:15.284509-08:00,info,1346916,CALL,,fsm_start_xfer_routing: END
+b2bfull,2025-11-14T12:07:15.284524-08:00,info,1346916,CALL.FSM,,EXIT TRANSITION : events::Established::transfer(const event_transfer& event)
+b2bfull,2025-11-14T12:07:15.284538-08:00,info,1346916,CALL.FSM,,ENTER STATE     : events::Xfer_routing
+b2bfull,2025-11-14T12:07:15.315181-08:00,info,1346920,ENGINE,,"umsctl_route_ready: result=RR_SUCCESS(0), cmd_id=f9d3ebea-14e5-4512-8d5a-98c6c37305c6"
+b2bfull,2025-11-14T12:07:15.315254-08:00,info,1346916,CALL,,on_routing_received: BEGIN
+b2bfull,2025-11-14T12:07:15.315375-08:00,info,1346916,CALL,,"log_routing_ways: {
+REGULAR CALL
+ 911: [uid=, email=(0), sms=(0), phone_id=0, phone_desk_id=0, phone_port_id=0, notification_id=0]
+extra: 
+routes: 5
+-
+id=0044c4a3-fc61-4d1b-9c90-852b8e4f186c; group=1
+sip: ep=127.0.0.1:5060{UDP}; from=+16126766500; from_dn=[SPAM]TWIN,FourPointO; to=39290171; to_dn=Shop; p_asserted_identity=; p_al_tn=; p_al_linkid=; x_charge_info=; ss_attestation=A; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_org_id=
+hist: leid=1428213
+ from num=+16126766500; dn=[SPAM]TWIN,FourPointO; iaccount=0; device=; dt=PSTN
+ to num=103; dn=Shop; iaccount=21478; device=39290171; dt=pbx; ss_attestation=A; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; orgid=1162
+ctrl: expires=30; maxc (from=0, to=9); cr (from=No, to=Yes); paging_type (from=Unknown, to=); dtmf_suffix=; srtp_enabled (from=0, to=0); transcript_enabled (from=0, to=0); faxing_type (from=, to=); languages: (from=, to=en-US, main=en-US); country_ids: (from=1, to=1); playlist_ids: (from=0, to=972);
+ caller_verified=verified; spam_level=spam; x_feature: (call_type=hg, hg_name=FourPointO); diversion: (did=, display name=, reason=, account_id=0)
+-
+id=4fd0d168-e0bd-4863-bfd0-0f401a4cc993; group=1
+sip: ep=127.0.0.1:5060{UDP}; from=+16126766500; from_dn=[SPAM]TWIN,FourPointO; to=86205401; to_dn=Jenn Nagorski; p_asserted_identity=; p_al_tn=; p_al_linkid=; x_charge_info=; ss_attestation=A; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_org_id=
+hist: leid=1428213
+ from num=+16126766500; dn=[SPAM]TWIN,FourPointO; iaccount=0; device=; dt=PSTN
+ to num=102; dn=Jenn Nagorski; iaccount=21480; device=86205401; dt=mobile; ss_attestation=A; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; orgid=1162
+ctrl: expires=30; maxc (from=0, to=4); cr (from=No, to=Yes); paging_type (from=Unknown, to=); dtmf_suffix=; srtp_enabled (from=0, to=0); transcript_enabled (from=0, to=0); faxing_type (from=, to=); languages: (from=, to=en-US, main=en-US); country_ids: (from=1, to=1); playlist_ids: (from=0, to=972);
+ caller_verified=verified; spam_level=spam; x_feature: (call_type=hg, hg_name=FourPointO); diversion: (did=, display name=, reason=, account_id=0)
+-
+id=59cb2a6f-babd-4181-9170-d9cdbf441b92; group=1
+sip: ep=127.0.0.1:5060{UDP}; from=+16126766500; from_dn=[SPAM]TWIN,FourPointO; to=94252120; to_dn=Jenn Nagorski; p_asserted_identity=; p_al_tn=; p_al_linkid=; x_charge_info=; ss_attestation=A; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_org_id=
+hist: leid=1428213
+ from num=+16126766500; dn=[SPAM]TWIN,FourPointO; iaccount=0; device=; dt=PSTN
+ to num=102; dn=Jenn Nagorski; iaccount=21480; device=94252120; dt=pbx; ss_attestation=A; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; orgid=1162
+ctrl: expires=30; maxc (from=0, to=9); cr (from=No, to=Yes); paging_type (from=Unknown, to=); dtmf_suffix=; srtp_enabled (from=0, to=0); transcript_enabled (from=0, to=0); faxing_type (from=, to=); languages: (from=, to=en-US, main=en-US); country_ids: (from=1, to=1); playlist_ids: (from=0, to=972);
+ caller_verified=verified; spam_level=spam; x_feature: (call_type=hg, hg_name=FourPointO); diversion: (did=, display name=, reason=, account_id=0)
+-
+id=63dcffd5-50e2-4f96-96b2-062820fb5b7a; group=1
+sip: ep=127.0.0.1:5060{UDP}; from=+16126766500; from_dn=[SPAM]TWIN,FourPointO; to=25324658; to_dn=Matt; p_asserted_identity=; p_al_tn=; p_al_linkid=; x_charge_info=; ss_attestation=A; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_org_id=
+hist: leid=1428213
+ from num=+16126766500; dn=[SPAM]TWIN,FourPointO; iaccount=0; device=; dt=PSTN
+ to num=104; dn=Matt; iaccount=21482; device=25324658; dt=pbx; ss_attestation=A; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; orgid=1162
+ctrl: expires=30; maxc (from=0, to=9); cr (from=No, to=Yes); paging_type (from=Unknown, to=); dtmf_suffix=; srtp_enabled (from=0, to=0); transcript_enabled (from=0, to=0); faxing_type (from=, to=); languages: (from=, to=en-US, main=en-US); country_ids: (from=1, to=1); playlist_ids: (from=0, to=972);
+ caller_verified=verified; spam_level=spam; x_feature: (call_type=hg, hg_name=FourPointO); diversion: (did=, display name=, reason=, account_id=0)
+-
+id=ec469293-bbf9-4c6d-b02c-f55084e3894b; group=1
+sip: ep=127.0.0.1:5060{UDP}; from=+16126766500; from_dn=[SPAM]TWIN,FourPointO; to=36706532; to_dn=Chris; p_asserted_identity=; p_al_tn=; p_al_linkid=; x_charge_info=; ss_attestation=A; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_org_id=
+hist: leid=1428213
+ from num=+16126766500; dn=[SPAM]TWIN,FourPointO; iaccount=0; device=; dt=PSTN
+ to num=100; dn=Chris; iaccount=47120; device=36706532; dt=pbx; ss_attestation=A; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; orgid=1162
+ctrl: expires=30; maxc (from=0, to=9); cr (from=No, to=Yes); paging_type (from=Unknown, to=); dtmf_suffix=; srtp_enabled (from=0, to=0); transcript_enabled (from=0, to=0); faxing_type (from=, to=); languages: (from=, to=en-US, main=en-US); country_ids: (from=1, to=1); playlist_ids: (from=0, to=972);
+ caller_verified=verified; spam_level=spam; x_feature: (call_type=hg, hg_name=FourPointO); diversion: (did=, display name=, reason=, account_id=0)
+} seq=1; last=true;"
+b2bfull,2025-11-14T12:07:15.315397-08:00,info,1346916,CALL.FSM,,LEAVING STATE   : events::Xfer_routing
+b2bfull,2025-11-14T12:07:15.315412-08:00,info,1346916,CALL.FSM,,ENTER TRANSITION: events::Xfer_routing::routing_ready(const std::shared_ptr<routing_ways>& rws)
+b2bfull,2025-11-14T12:07:15.315427-08:00,info,1346916,CALL,,fsm_stop_routing_timer: 
+b2bfull,2025-11-14T12:07:15.315470-08:00,info,1346916,CALL,,"fsm_perform_precall_ops: BEGIN. FSM state: events::Xfer_routing/call_mode: regular, ""a77965685"" => """", router: 0-1, srtpp(ports: [a: 52606, v: 52610]/[a: 52608, v: 52612]), l(task_id=1074225500;, cnam: TWIN CITIES,MN, rtp: [a out codec: (PCMU/0) in codec: (PCMU/0)/loc:72.53.173.177/ext:72.53.173.177:52606 accepted {(PCMU/0),(PCMA/8),(G729/18, annexb=no)}, rejected {}, , mode: STD, rtcp-fb: none,v out codec: - in codec: -/loc:72.53.173.177/ext:72.53.173.177:52610 accepted {}, rejected {}, , mode: STD, rtcp-fb: none], device type: PSTN, faxing type: , late binding: 0), r(task_id=2147562682;, cnam: , rtp: [a out codec: (PCMU/0) in codec: (PCMU/0)/loc:72.53.173.177/ext:72.53.173.177:52608 accepted {(PCMU/0)}, rejected {}, , mode: STD, rtcp-fb: none,v out codec: - in codec: -/loc:72.53.173.177/ext:72.53.173.177:52612 accepted {}, rejected {}, , mode: STD, rtcp-fb: none], device type: HuntGroup, faxing type: , late binding: 0),  state: sip_call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va, left_sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30, leid: 1428213, org_id: 1162, from(dn:[SPAM]TWIN CITIES,MN,num:+16126766500,dev:/PSTN,acct:0,p_al_linkid:), to(dn:FourPointO,num:+19528732362,dev:a77965685/HuntGroup,acct:21468,p_al_linkid:), location(left:external,right:internal), language(left:,right:en-US,org:en-US), call_type=regular_call, hg_xfer_account=0, start: 2025-Nov-14 20:07:15, connect: 2025-Nov-14 20:07:15, diversion: [did: , display name: , reason: , account_id: 0]; m_agent_customer_swapped=0"
+b2bfull,2025-11-14T12:07:15.315522-08:00,info,1346916,CALL,,"fsm_perform_precall_ops: END. FSM state: events::Xfer_routing/call_mode: regular, ""a77965685"" => """", router: 0-1, srtpp(ports: [a: 52606, v: 52610]/[a: 52608, v: 52612]), l(task_id=1074225500;, cnam: TWIN CITIES,MN, rtp: [a out codec: (PCMU/0) in codec: (PCMU/0)/loc:72.53.173.177/ext:72.53.173.177:52606 accepted {(PCMU/0),(PCMA/8),(G729/18, annexb=no)}, rejected {}, , mode: STD, rtcp-fb: none,v out codec: - in codec: -/loc:72.53.173.177/ext:72.53.173.177:52610 accepted {}, rejected {}, , mode: STD, rtcp-fb: none], device type: PSTN, faxing type: , late binding: 0), r(task_id=2147562682;, cnam: , rtp: [a out codec: (PCMU/0) in codec: (PCMU/0)/loc:72.53.173.177/ext:72.53.173.177:52608 accepted {(PCMU/0)}, rejected {}, , mode: STD, rtcp-fb: none,v out codec: - in codec: -/loc:72.53.173.177/ext:72.53.173.177:52612 accepted {}, rejected {}, , mode: STD, rtcp-fb: none], device type: HuntGroup, faxing type: , late binding: 0),  state: sip_call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va, left_sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30, leid: 1428213, org_id: 1162, from(dn:[SPAM]TWIN CITIES,MN,num:+16126766500,dev:/PSTN,acct:0,p_al_linkid:), to(dn:FourPointO,num:+19528732362,dev:a77965685/HuntGroup,acct:21468,p_al_linkid:), location(left:external,right:internal), language(left:,right:en-US,org:en-US), call_type=regular_call, hg_xfer_account=0, start: 2025-Nov-14 20:07:15, connect: 2025-Nov-14 20:07:15, diversion: [did: , display name: , reason: , account_id: 0]; m_agent_customer_swapped=0"
+b2bfull,2025-11-14T12:07:15.315576-08:00,info,1346916,CALL,,"fsm_start_new_leg: BEGIN. FSM state: events::Xfer_routing/call_mode: regular, ""a77965685"" => """", router: 0-1, srtpp(ports: [a: 52606, v: 52610]/[a: 52608, v: 52612]), l(task_id=1074225500;, cnam: TWIN CITIES,MN, rtp: [a out codec: (PCMU/0) in codec: (PCMU/0)/loc:72.53.173.177/ext:72.53.173.177:52606 accepted {(PCMU/0),(PCMA/8),(G729/18, annexb=no)}, rejected {}, , mode: STD, rtcp-fb: none,v out codec: - in codec: -/loc:72.53.173.177/ext:72.53.173.177:52610 accepted {}, rejected {}, , mode: STD, rtcp-fb: none], device type: PSTN, faxing type: , late binding: 0), r(task_id=2147562682;, cnam: , rtp: [a out codec: (PCMU/0) in codec: (PCMU/0)/loc:72.53.173.177/ext:72.53.173.177:52608 accepted {(PCMU/0)}, rejected {}, , mode: STD, rtcp-fb: none,v out codec: - in codec: -/loc:72.53.173.177/ext:72.53.173.177:52612 accepted {}, rejected {}, , mode: STD, rtcp-fb: none], device type: HuntGroup, faxing type: , late binding: 0),  state: sip_call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va, left_sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30, leid: 1428213, org_id: 1162, from(dn:[SPAM]TWIN CITIES,MN,num:+16126766500,dev:/PSTN,acct:0,p_al_linkid:), to(dn:FourPointO,num:+19528732362,dev:a77965685/HuntGroup,acct:21468,p_al_linkid:), location(left:external,right:internal), language(left:,right:en-US,org:en-US), call_type=regular_call, hg_xfer_account=0, start: 2025-Nov-14 20:07:15, connect: 2025-Nov-14 20:07:15, diversion: [did: , display name: , reason: , account_id: 0]; m_agent_customer_swapped=0"
+b2bfull,2025-11-14T12:07:15.315592-08:00,info,1346916,CALL,,fsm_start_new_leg:  rws = 0x7f46c40b2788
+b2bfull,2025-11-14T12:07:15.315607-08:00,info,1346916,CALL,,fsm_start_new_leg: For route +16126766500 => 39290171
+b2bfull,2025-11-14T12:07:15.315629-08:00,info,1346916,CALL,,fsm_start_new_leg: For route +16126766500 => 39290171 allowed trans-coding type: NONE
+b2bfull,2025-11-14T12:07:15.315674-08:00,info,1346916,CALL,,fsm_start_new_leg: For route +16126766500 => 86205401
+b2bfull,2025-11-14T12:07:15.315690-08:00,info,1346916,CALL,,fsm_start_new_leg: For route +16126766500 => 86205401 allowed trans-coding type: PSTN_TO_MOBILE
+b2bfull,2025-11-14T12:07:15.315735-08:00,info,1346916,CALL,,fsm_start_new_leg: For route +16126766500 => 94252120
+b2bfull,2025-11-14T12:07:15.315750-08:00,info,1346916,CALL,,fsm_start_new_leg: For route +16126766500 => 94252120 allowed trans-coding type: NONE
+b2bfull,2025-11-14T12:07:15.315824-08:00,info,1346916,CALL,,fsm_start_new_leg: For route +16126766500 => 25324658
+b2bfull,2025-11-14T12:07:15.315842-08:00,info,1346916,CALL,,fsm_start_new_leg: For route +16126766500 => 25324658 allowed trans-coding type: NONE
+b2bfull,2025-11-14T12:07:15.315892-08:00,info,1346916,CALL,,fsm_start_new_leg: For route +16126766500 => 36706532
+b2bfull,2025-11-14T12:07:15.315910-08:00,info,1346916,CALL,,fsm_start_new_leg: For route +16126766500 => 36706532 allowed trans-coding type: NONE
+b2bfull,2025-11-14T12:07:15.315961-08:00,info,1346916,CALL,,fsm_start_new_leg: Total processed 5 route(s)
+b2bfull,2025-11-14T12:07:15.315976-08:00,info,1346916,CALL,,fsm_start_new_leg: Expiration time is 30s
+b2bfull,2025-11-14T12:07:15.315991-08:00,info,1346916,CALL,,fsm_start_new_leg: Trying timer is set to 30s
+b2bfull,2025-11-14T12:07:15.316006-08:00,info,1346916,CALL,,"fsm_start_new_leg: END. FSM state: events::Xfer_routing/call_mode: regular, ""a77965685"" => """", router: 0-1, srtpp(ports: [a: 52606, v: 52610]/[a: 52608, v: 52612]), l(task_id=1074225500;, cnam: TWIN CITIES,MN, rtp: [a out codec: (PCMU/0) in codec: (PCMU/0)/loc:72.53.173.177/ext:72.53.173.177:52606 accepted {(PCMU/0),(PCMA/8),(G729/18, annexb=no)}, rejected {}, , mode: STD, rtcp-fb: none,v out codec: - in codec: -/loc:72.53.173.177/ext:72.53.173.177:52610 accepted {}, rejected {}, , mode: STD, rtcp-fb: none], device type: PSTN, faxing type: , late binding: 0), r(task_id=2147562682;, cnam: , rtp: [a out codec: (PCMU/0) in codec: (PCMU/0)/loc:72.53.173.177/ext:72.53.173.177:52608 accepted {(PCMU/0)}, rejected {}, , mode: STD, rtcp-fb: none,v out codec: - in codec: -/loc:72.53.173.177/ext:72.53.173.177:52612 accepted {}, rejected {}, , mode: STD, rtcp-fb: none], device type: HuntGroup, faxing type: , late binding: 0),  state: sip_call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va, left_sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30, leid: 1428213, org_id: 1162, from(dn:[SPAM]TWIN CITIES,MN,num:+16126766500,dev:/PSTN,acct:0,p_al_linkid:), to(dn:FourPointO,num:+19528732362,dev:a77965685/HuntGroup,acct:21468,p_al_linkid:), location(left:external,right:internal), language(left:,right:en-US,org:en-US), call_type=regular_call, hg_xfer_account=0, start: 2025-Nov-14 20:07:15, connect: 2025-Nov-14 20:07:15, diversion: [did: , display name: , reason: , account_id: 0]; m_agent_customer_swapped=0"
+b2bfull,2025-11-14T12:07:15.316021-08:00,info,1346916,CALL.FSM,,EXIT TRANSITION : events::Xfer_routing::routing_ready(const std::shared_ptr<routing_ways>& rws)
+b2bfull,2025-11-14T12:07:15.316036-08:00,info,1346916,CALL.FSM,,ENTER STATE     : events::Xfer_calling
+b2bfull,2025-11-14T12:07:15.316074-08:00,info,1346910,ENGINE,,create_sip_invites: Starting outgoing INVITE (regular). leg_id=1 SIP task_id=1074225501;/sip_call_id=07ae0296-ef44-438b-af2f-09475990cf7a@hpbx097-1.va;
+b2bfull,2025-11-14T12:07:15.316310-08:00,info,1346910,ENGINE,,create_sip_invites: Starting outgoing INVITE (mobile). leg_id=2 SIP task_id=1074225502;/sip_call_id=fd7123a6-0578-404c-a630-d71ca84020c5@hpbx097-1.va;
+b2bfull,2025-11-14T12:07:15.316487-08:00,info,1346910,ENGINE,,create_sip_invites: Starting outgoing INVITE (regular). leg_id=3 SIP task_id=1074225503;/sip_call_id=8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va;
+b2bfull,2025-11-14T12:07:15.316743-08:00,info,1346910,ENGINE,,create_sip_invites: Starting outgoing INVITE (regular). leg_id=4 SIP task_id=1074225504;/sip_call_id=7a89dba0-713d-44ca-91ea-5aa624d23a84@hpbx097-1.va;
+b2bfull,2025-11-14T12:07:15.317005-08:00,info,1346910,ENGINE,,create_sip_invites: Starting outgoing INVITE (regular). leg_id=5 SIP task_id=1074225505;/sip_call_id=fd9e4384-ef03-4a14-98b4-495c0e5e8587@hpbx097-1.va;
+b2bfull,2025-11-14T12:07:15.317172-08:00,info,1346916,CALL.FSM,,LEAVING STATE   : events::Xfer_calling
+b2bfull,2025-11-14T12:07:15.317210-08:00,info,1346916,CALL.FSM,,ENTER TRANSITION: events::Xfer_calling::sip_invite_created(const outgoing_task_info_list_ptr& task_list)
+b2bfull,2025-11-14T12:07:15.317228-08:00,info,1346916,CALL,,fsm_store_outgoing_task: BEGIN
+b2bfull,2025-11-14T12:07:15.317244-08:00,info,1346916,CALL,,"fsm_store_outgoing_task: leg_id=1, SIP task_id=1074225501; sip_call_id=07ae0296-ef44-438b-af2f-09475990cf7a@hpbx097-1.va;"
+b2bfull,2025-11-14T12:07:15.317296-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_INFO : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; gid=e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:4:1; org_id=1162; leid=1428213; state=CS_CALLING; from=+16126766500; from_dn=[SPAM]TWIN,FourPointO; from_device_id=; from_iacct=0; from_device_type=6; from_location=LOC_EXTERNAL; to=103; to_dn=Shop; to_device_id=39290171; to_iacct=21478; to_device_type=0; to_location=LOC_INTERNAL; audio=-1; reason=UNDETERMINED; call_type=0; x_feature=[call_type=1; spam_level=spam; hg_name=FourPointO; hg_client_name=[SPAM]TWIN CITIES,MN; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified_caller=1; cc_autoanswer=false; unknown_params[original_to_account_id:21468,original_to_did:+19528732362,original_to_dn:FourPointO]]; srtpp_jid=srtpp; diversion=[did=; display_name=; reason=; account_id=0]; from sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30; to sip_call_id=07ae0296-ef44-438b-af2f-09475990cf7a@hpbx097-1.va;}  to=""(all)"" cmd_id=25070afa-cb70-4ec8-8478-be94e24cd2d5;"
+b2bfull,2025-11-14T12:07:15.317278-08:00,info,1346910,SIP.TRANSP.MSG,,"sip_call_id=07ae0296-ef44-438b-af2f-09475990cf7a@hpbx097-1.va;
+> Protocol: UDP
+> send from: 72.53.173.177:1024
+> send to:   127.0.0.1:5060
+> size: 1142
+INVITE sip:39290171@127.0.0.1:5060 SIP/2.0#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;branch=z9hG4bK1dafcc2e;rport=0#015
+CSeq: 43430501 INVITE#015
+Call-ID: 07ae0296-ef44-438b-af2f-09475990cf7a@hpbx097-1.va#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=8fc06181#015
+To: ""Shop"" <sip:39290171@hpbx097.telecomsvc.com>#015
+Content-Length: 442#015
+Max-Forwards: 70#015
+Allow: INVITE,ACK,OPTIONS,BYE,CANCEL,REGISTER#015
+P-AL-StirShaken: attestation=A;origid=e673450e-7081-11eb-9439-0242ac130002#015
+Cisco-Guid: 1908add8-8b54-4ebc-a144-bf8b59bd438f#015
+P-AL-GID: e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:4:1#015
+Content-Type: application/sdp#015
+Contact: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@72.53.173.177:1024>#015
+#015
+v=0#015
+o=- 1 1 IN IP4 72.53.173.177#015
+s=SIP call#015
+c=IN IP4 72.53.173.177#015
+t=0 0#015
+a=sendrecv#015
+m=audio 52608 RTP/AVP 0 105 8 18 9 101#015
+a=rtpmap:0 PCMU/8000#015
+a=rtpmap:105 opus/48000/2#015
+a=fmtp:105 maxplaybackrate=16000; sprop-maxcapturerate=16000; maxaveragebitrate=20000; useinbandfec=1; maxptime=20#015
+a=rtpmap:8 PCMA/8000#015
+a=rtpmap:18 G729/8000#015
+a=fmtp:18 annexb=no#015
+a=rtpmap:9 G722/8000#015
+a=rtpmap:101 telephone-event/8000#015
+a=ptime:20#015
+a=sendrecv#015"
+b2bfull,2025-11-14T12:07:15.317352-08:00,info,1346916,CALL,,"fsm_store_outgoing_task: leg_id=2, SIP task_id=1074225502; sip_call_id=fd7123a6-0578-404c-a630-d71ca84020c5@hpbx097-1.va;"
+b2bfull,2025-11-14T12:07:15.317392-08:00,info,1346916,UMSCTL.PKT,,"Sending {PUSHD_WAKEUP_MESSAGE : device_id=86205401; call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; sip_call_id=fd7123a6-0578-404c-a630-d71ca84020c5@hpbx097-1.va; from=+16126766500; from_dn=[SPAM]TWIN,FourPointO; expires=1763150865000; x_feature=[call_type=1; spam_level=; hg_name=FourPointO; hg_client_name=[SPAM]TWIN CITIES,MN; ss_attestation=0; ss_orig_id=; ss_verified_caller=1; cc_autoanswer=false; unknown_params[original_to_dn:FourPointO,original_to_account_id:21468,original_to_did:+19528732362]]; diversion=[did=; display_name=; reason=; account_id=0]}  to=""(pushd)"" cmd_id=12f9eaf0-40a7-45b1-8ce8-f0f4db871a73;"
+b2bfull,2025-11-14T12:07:15.317411-08:00,info,1346910,SIP.TRANSP.MSG,,"sip_call_id=fd7123a6-0578-404c-a630-d71ca84020c5@hpbx097-1.va;
+> Protocol: UDP
+> send from: 72.53.173.177:1024
+> send to:   127.0.0.1:5060
+> size: 1283
+INVITE sip:86205401@127.0.0.1:5060 SIP/2.0#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;branch=z9hG4bK89b7b583;rport=0#015
+CSeq: 43430601 INVITE#015
+Call-ID: fd7123a6-0578-404c-a630-d71ca84020c5@hpbx097-1.va#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=9e73a909#015
+To: ""Jenn Nagorski"" <sip:86205401@hpbx097.telecomsvc.com>#015
+Content-Length: 442#015
+Max-Forwards: 70#015
+Allow: INVITE,ACK,OPTIONS,BYE,CANCEL,REGISTER#015
+Cisco-Guid: 1908add8-8b54-4ebc-a144-bf8b59bd438f#015
+P-AL-GID: e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:4:2#015
+X-Feature: call_type=hg;hg_client_name=""[SPAM]TWIN CITIES,MN"";hg_name=FourPointO;spam=spam;verified_caller=yes#015
+P-AL-StirShaken: attestation=A;origid=e673450e-7081-11eb-9439-0242ac130002#015
+P-Mobile-Dest: yes#015
+Content-Type: application/sdp#015
+Contact: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@72.53.173.177:1024>#015
+#015
+v=0#015
+o=- 1 1 IN IP4 72.53.173.177#015
+s=SIP call#015
+c=IN IP4 72.53.173.177#015
+t=0 0#015
+a=sendrecv#015
+m=audio 52608 RTP/AVP 105 0 8 18 9 101#015
+a=rtpmap:105 opus/48000/2#015
+a=fmtp:105 maxplaybackrate=16000; sprop-maxcapturerate=16000; maxaveragebitrate=20000; useinbandfec=1; maxptime=20#015
+a=rtpmap:0 PCMU/8000#015
+a=rtpmap:8 PCMA/8000#015
+a=rtpmap:18 G729/8000#015
+a=fmtp:18 annexb=no#015
+a=rtpmap:9 G722/8000#015
+a=rtpmap:101 telephone-event/8000#015
+a=ptime:20#015
+a=sendrecv#015"
+b2bfull,2025-11-14T12:07:15.317500-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_INFO : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; gid=e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:4:2; org_id=1162; leid=1428213; state=CS_CALLING; from=+16126766500; from_dn=[SPAM]TWIN,FourPointO; from_device_id=; from_iacct=0; from_device_type=6; from_location=LOC_EXTERNAL; to=102; to_dn=Jenn Nagorski; to_device_id=86205401; to_iacct=21480; to_device_type=7; to_location=LOC_INTERNAL; audio=-1; reason=UNDETERMINED; call_type=0; x_feature=[call_type=1; spam_level=spam; hg_name=FourPointO; hg_client_name=[SPAM]TWIN CITIES,MN; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified_caller=1; cc_autoanswer=false; unknown_params[original_to_dn:FourPointO,original_to_account_id:21468,original_to_did:+19528732362]]; srtpp_jid=srtpp; diversion=[did=; display_name=; reason=; account_id=0]; from sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30; to sip_call_id=fd7123a6-0578-404c-a630-d71ca84020c5@hpbx097-1.va;}  to=""(all)"" cmd_id=4ebf02c8-608f-4e20-9f05-4b7130da9f40;"
+b2bfull,2025-11-14T12:07:15.317518-08:00,info,1346910,SIP.TRANSP.MSG,,"sip_call_id=8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va;
+> Protocol: UDP
+> send from: 72.53.173.177:1024
+> send to:   127.0.0.1:5060
+> size: 1151
+INVITE sip:94252120@127.0.0.1:5060 SIP/2.0#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;branch=z9hG4bK43bac235;rport=0#015
+CSeq: 43430701 INVITE#015
+Call-ID: 8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=f98da0d6#015
+To: ""Jenn Nagorski"" <sip:94252120@hpbx097.telecomsvc.com>#015
+Content-Length: 442#015
+Max-Forwards: 70#015
+Allow: INVITE,ACK,OPTIONS,BYE,CANCEL,REGISTER#015
+P-AL-StirShaken: attestation=A;origid=e673450e-7081-11eb-9439-0242ac130002#015
+Cisco-Guid: 1908add8-8b54-4ebc-a144-bf8b59bd438f#015
+P-AL-GID: e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:4:3#015
+Content-Type: application/sdp#015
+Contact: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@72.53.173.177:1024>#015
+#015
+v=0#015
+o=- 1 1 IN IP4 72.53.173.177#015
+s=SIP call#015
+c=IN IP4 72.53.173.177#015
+t=0 0#015
+a=sendrecv#015
+m=audio 52608 RTP/AVP 0 105 8 18 9 101#015
+a=rtpmap:0 PCMU/8000#015
+a=rtpmap:105 opus/48000/2#015
+a=fmtp:105 maxplaybackrate=16000; sprop-maxcapturerate=16000; maxaveragebitrate=20000; useinbandfec=1; maxptime=20#015
+a=rtpmap:8 PCMA/8000#015
+a=rtpmap:18 G729/8000#015
+a=fmtp:18 annexb=no#015
+a=rtpmap:9 G722/8000#015
+a=rtpmap:101 telephone-event/8000#015
+a=ptime:20#015
+a=sendrecv#015"
+b2bfull,2025-11-14T12:07:15.317535-08:00,info,1346916,CALL,,"fsm_store_outgoing_task: leg_id=3, SIP task_id=1074225503; sip_call_id=8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va;"
+b2bfull,2025-11-14T12:07:15.317581-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_INFO : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; gid=e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:4:3; org_id=1162; leid=1428213; state=CS_CALLING; from=+16126766500; from_dn=[SPAM]TWIN,FourPointO; from_device_id=; from_iacct=0; from_device_type=6; from_location=LOC_EXTERNAL; to=102; to_dn=Jenn Nagorski; to_device_id=94252120; to_iacct=21480; to_device_type=0; to_location=LOC_INTERNAL; audio=-1; reason=UNDETERMINED; call_type=0; x_feature=[call_type=1; spam_level=spam; hg_name=FourPointO; hg_client_name=[SPAM]TWIN CITIES,MN; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified_caller=1; cc_autoanswer=false; unknown_params[original_to_account_id:21468,original_to_dn:FourPointO,original_to_did:+19528732362]]; srtpp_jid=srtpp; diversion=[did=; display_name=; reason=; account_id=0]; from sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30; to sip_call_id=8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va;}  to=""(all)"" cmd_id=ce238160-f282-4077-a6e2-31a4fe8bbc82;"
+b2bfull,2025-11-14T12:07:15.317596-08:00,info,1346916,CALL,,"fsm_store_outgoing_task: leg_id=4, SIP task_id=1074225504; sip_call_id=7a89dba0-713d-44ca-91ea-5aa624d23a84@hpbx097-1.va;"
+b2bfull,2025-11-14T12:07:15.317868-08:00,info,1346910,SIP.TRANSP.MSG,,"sip_call_id=7a89dba0-713d-44ca-91ea-5aa624d23a84@hpbx097-1.va;
+> Protocol: UDP
+> send from: 72.53.173.177:1024
+> send to:   127.0.0.1:5060
+> size: 1142
+INVITE sip:25324658@127.0.0.1:5060 SIP/2.0#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;branch=z9hG4bK4d06d0fd;rport=0#015
+CSeq: 43430801 INVITE#015
+Call-ID: 7a89dba0-713d-44ca-91ea-5aa624d23a84@hpbx097-1.va#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=113f5292#015
+To: ""Matt"" <sip:25324658@hpbx097.telecomsvc.com>#015
+Content-Length: 442#015
+Max-Forwards: 70#015
+Allow: INVITE,ACK,OPTIONS,BYE,CANCEL,REGISTER#015
+P-AL-GID: e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:4:4#015
+Cisco-Guid: 1908add8-8b54-4ebc-a144-bf8b59bd438f#015
+P-AL-StirShaken: attestation=A;origid=e673450e-7081-11eb-9439-0242ac130002#015
+Content-Type: application/sdp#015
+Contact: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@72.53.173.177:1024>#015
+#015
+v=0#015
+o=- 1 1 IN IP4 72.53.173.177#015
+s=SIP call#015
+c=IN IP4 72.53.173.177#015
+t=0 0#015
+a=sendrecv#015
+m=audio 52608 RTP/AVP 0 105 8 18 9 101#015
+a=rtpmap:0 PCMU/8000#015
+a=rtpmap:105 opus/48000/2#015
+a=fmtp:105 maxplaybackrate=16000; sprop-maxcapturerate=16000; maxaveragebitrate=20000; useinbandfec=1; maxptime=20#015
+a=rtpmap:8 PCMA/8000#015
+a=rtpmap:18 G729/8000#015
+a=fmtp:18 annexb=no#015
+a=rtpmap:9 G722/8000#015
+a=rtpmap:101 telephone-event/8000#015
+a=ptime:20#015
+a=sendrecv#015"
+b2bfull,2025-11-14T12:07:15.317884-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_INFO : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; gid=e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:4:4; org_id=1162; leid=1428213; state=CS_CALLING; from=+16126766500; from_dn=[SPAM]TWIN,FourPointO; from_device_id=; from_iacct=0; from_device_type=6; from_location=LOC_EXTERNAL; to=104; to_dn=Matt; to_device_id=25324658; to_iacct=21482; to_device_type=0; to_location=LOC_INTERNAL; audio=-1; reason=UNDETERMINED; call_type=0; x_feature=[call_type=1; spam_level=spam; hg_name=FourPointO; hg_client_name=[SPAM]TWIN CITIES,MN; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified_caller=1; cc_autoanswer=false; unknown_params[original_to_dn:FourPointO,original_to_did:+19528732362,original_to_account_id:21468]]; srtpp_jid=srtpp; diversion=[did=; display_name=; reason=; account_id=0]; from sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30; to sip_call_id=7a89dba0-713d-44ca-91ea-5aa624d23a84@hpbx097-1.va;}  to=""(all)"" cmd_id=18cc8856-c80d-4fcd-b84c-cc28a4a69b1e;"
+b2bfull,2025-11-14T12:07:15.317915-08:00,info,1346916,CALL,,"fsm_store_outgoing_task: leg_id=5, SIP task_id=1074225505; sip_call_id=fd9e4384-ef03-4a14-98b4-495c0e5e8587@hpbx097-1.va;"
+b2bfull,2025-11-14T12:07:15.317948-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_INFO : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; gid=e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:4:5; org_id=1162; leid=1428213; state=CS_CALLING; from=+16126766500; from_dn=[SPAM]TWIN,FourPointO; from_device_id=; from_iacct=0; from_device_type=6; from_location=LOC_EXTERNAL; to=100; to_dn=Chris; to_device_id=36706532; to_iacct=47120; to_device_type=0; to_location=LOC_INTERNAL; audio=-1; reason=UNDETERMINED; call_type=0; x_feature=[call_type=1; spam_level=spam; hg_name=FourPointO; hg_client_name=[SPAM]TWIN CITIES,MN; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified_caller=1; cc_autoanswer=false; unknown_params[original_to_dn:FourPointO,original_to_did:+19528732362,original_to_account_id:21468]]; srtpp_jid=srtpp; diversion=[did=; display_name=; reason=; account_id=0]; from sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30; to sip_call_id=fd9e4384-ef03-4a14-98b4-495c0e5e8587@hpbx097-1.va;}  to=""(all)"" cmd_id=3dd0776c-f4d4-4f86-8a81-2fcf93861eed;"
+b2bfull,2025-11-14T12:07:15.317963-08:00,info,1346916,CALL,,fsm_store_outgoing_task: END
+b2bfull,2025-11-14T12:07:15.317979-08:00,info,1346916,CALL.FSM,,EXIT TRANSITION : events::Xfer_calling::sip_invite_created(const outgoing_task_info_list_ptr& task_list)
+b2bfull,2025-11-14T12:07:15.317994-08:00,info,1346916,CALL.FSM,,ENTER STATE     : events::Xfer_calling
+b2bfull,2025-11-14T12:07:15.318025-08:00,info,1346910,SIP.TRANSP.MSG,,"sip_call_id=fd9e4384-ef03-4a14-98b4-495c0e5e8587@hpbx097-1.va;
+> Protocol: UDP
+> send from: 72.53.173.177:1024
+> send to:   127.0.0.1:5060
+> size: 1143
+INVITE sip:36706532@127.0.0.1:5060 SIP/2.0#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;branch=z9hG4bKc7c166b1;rport=0#015
+CSeq: 43430901 INVITE#015
+Call-ID: fd9e4384-ef03-4a14-98b4-495c0e5e8587@hpbx097-1.va#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=09824a73#015
+To: ""Chris"" <sip:36706532@hpbx097.telecomsvc.com>#015
+Content-Length: 442#015
+Max-Forwards: 70#015
+Allow: INVITE,ACK,OPTIONS,BYE,CANCEL,REGISTER#015
+P-AL-StirShaken: attestation=A;origid=e673450e-7081-11eb-9439-0242ac130002#015
+P-AL-GID: e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:4:5#015
+Cisco-Guid: 1908add8-8b54-4ebc-a144-bf8b59bd438f#015
+Content-Type: application/sdp#015
+Contact: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@72.53.173.177:1024>#015
+#015
+v=0#015
+o=- 1 1 IN IP4 72.53.173.177#015
+s=SIP call#015
+c=IN IP4 72.53.173.177#015
+t=0 0#015
+a=sendrecv#015
+m=audio 52608 RTP/AVP 0 105 8 18 9 101#015
+a=rtpmap:0 PCMU/8000#015
+a=rtpmap:105 opus/48000/2#015
+a=fmtp:105 maxplaybackrate=16000; sprop-maxcapturerate=16000; maxaveragebitrate=20000; useinbandfec=1; maxptime=20#015
+a=rtpmap:8 PCMA/8000#015
+a=rtpmap:18 G729/8000#015
+a=fmtp:18 annexb=no#015
+a=rtpmap:9 G722/8000#015
+a=rtpmap:101 telephone-event/8000#015
+a=ptime:20#015
+a=sendrecv#015"
+b2bfull,2025-11-14T12:07:15.318102-08:00,info,1346912,SIP.TRANSP.MSG,,"sip_call_id=07ae0296-ef44-438b-af2f-09475990cf7a@hpbx097-1.va;
+> Protocol: UDP
+> received from: 127.0.0.1:5060
+> received to:   72.53.173.177:1024
+> size: 406 bytes
+SIP/2.0 100 trying -- your call is important to us#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;branch=z9hG4bK1dafcc2e;rport=1024;received=72.53.173.177#015
+CSeq: 43430501 INVITE#015
+Call-ID: 07ae0296-ef44-438b-af2f-09475990cf7a@hpbx097-1.va#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=8fc06181#015
+To: ""Shop"" <sip:39290171@hpbx097.telecomsvc.com>#015
+Server: HPBX proxy#015
+Content-Length: 0#015
+#015"
+b2bfull,2025-11-14T12:07:15.318765-08:00,info,1346912,SIP.TRANSP.MSG,,"sip_call_id=fd7123a6-0578-404c-a630-d71ca84020c5@hpbx097-1.va;
+> Protocol: UDP
+> received from: 127.0.0.1:5060
+> received to:   72.53.173.177:1024
+> size: 415 bytes
+SIP/2.0 100 trying -- your call is important to us#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;branch=z9hG4bK89b7b583;rport=1024;received=72.53.173.177#015
+CSeq: 43430601 INVITE#015
+Call-ID: fd7123a6-0578-404c-a630-d71ca84020c5@hpbx097-1.va#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=9e73a909#015
+To: ""Jenn Nagorski"" <sip:86205401@hpbx097.telecomsvc.com>#015
+Server: HPBX proxy#015
+Content-Length: 0#015
+#015"
+b2bfull,2025-11-14T12:07:15.318899-08:00,info,1346912,SIP.TRANSP.MSG,,"sip_call_id=8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va;
+> Protocol: UDP
+> received from: 127.0.0.1:5060
+> received to:   72.53.173.177:1024
+> size: 415 bytes
+SIP/2.0 100 trying -- your call is important to us#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;branch=z9hG4bK43bac235;rport=1024;received=72.53.173.177#015
+CSeq: 43430701 INVITE#015
+Call-ID: 8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=f98da0d6#015
+To: ""Jenn Nagorski"" <sip:94252120@hpbx097.telecomsvc.com>#015
+Server: HPBX proxy#015
+Content-Length: 0#015
+#015"
+b2bfull,2025-11-14T12:07:15.319043-08:00,info,1346912,SIP.TRANSP.MSG,,"sip_call_id=7a89dba0-713d-44ca-91ea-5aa624d23a84@hpbx097-1.va;
+> Protocol: UDP
+> received from: 127.0.0.1:5060
+> received to:   72.53.173.177:1024
+> size: 406 bytes
+SIP/2.0 100 trying -- your call is important to us#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;branch=z9hG4bK4d06d0fd;rport=1024;received=72.53.173.177#015
+CSeq: 43430801 INVITE#015
+Call-ID: 7a89dba0-713d-44ca-91ea-5aa624d23a84@hpbx097-1.va#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=113f5292#015
+To: ""Matt"" <sip:25324658@hpbx097.telecomsvc.com>#015
+Server: HPBX proxy#015
+Content-Length: 0#015
+#015"
+b2bfull,2025-11-14T12:07:15.319285-08:00,info,1346912,SIP.TRANSP.MSG,,"sip_call_id=fd9e4384-ef03-4a14-98b4-495c0e5e8587@hpbx097-1.va;
+> Protocol: UDP
+> received from: 127.0.0.1:5060
+> received to:   72.53.173.177:1024
+> size: 407 bytes
+SIP/2.0 100 trying -- your call is important to us#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;branch=z9hG4bKc7c166b1;rport=1024;received=72.53.173.177#015
+CSeq: 43430901 INVITE#015
+Call-ID: fd9e4384-ef03-4a14-98b4-495c0e5e8587@hpbx097-1.va#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=09824a73#015
+To: ""Chris"" <sip:36706532@hpbx097.telecomsvc.com>#015
+Server: HPBX proxy#015
+Content-Length: 0#015
+#015"
+b2bfull,2025-11-14T12:07:15.348096-08:00,info,1346912,SIP.TRANSP.MSG,,"sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30;
+> Protocol: UDP
+> received from: 72.53.173.177:5060
+> received to:   72.53.173.177:1024
+> size: 945 bytes
+ACK sip:+19528732362@72.53.173.177:1024;user=phone SIP/2.0#015
+Record-Route: <sip:72.53.173.177;lr=on;ftag=a3ew7rac1c201e-L196-e28237515e5494c1>#015
+Via: SIP/2.0/UDP 72.53.173.177;branch=z9hG4bKfde1.c1254060248e9680a8da6dd8987f9cd1.0#015
+Via: SIP/2.0/UDP 172.28.32.11:5060;rport=5060;branch=z9hG4bK-1442401242-018e78996ac2b61e#015
+Via: SIP/2.0/UDP 172.28.32.30:5070;branch=z9hG4bK-L196-df24fd2fb5eff8f9#015
+Route: <sip:72.53.173.177;lr=on;ftag=a3ew7rac1c201e-L196-e28237515e5494c1>#015
+From: ""TWIN CITIES,MN"" <sip:+16126766500@172.28.32.30:5070>;tag=a3ew7rac1c201e-L196-e28237515e5494c1#015
+To: <sip:+19528732362@172.28.32.11:5080;user=phone>;tag=6d7b0224#015
+Call-ID: L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30#015
+CSeq: 1 ACK#015
+Contact: <sip:+16126766500@172.28.32.30:5070;alias=172.28.32.11~5060~1>#015
+Max-Forwards: 68#015
+User-Agent: AccessLine SIP Gateway/vco-2025.2.0#015
+P-AL-Trunk: hpbx097#015
+P-AL-GID: e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:2:0#015
+Content-Length: 0#015
+#015"
+b2bfull,2025-11-14T12:07:15.348249-08:00,info,1346916,CALL,,on_sip_incoming_ack: task_id=1074225500; txn_id=1466417
+b2bfull,2025-11-14T12:07:15.437333-08:00,info,1346912,SIP.TRANSP.MSG,,"sip_call_id=8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va;
+> Protocol: UDP
+> received from: 127.0.0.1:5060
+> received to:   72.53.173.177:1024
+> size: 750 bytes
+SIP/2.0 180 Ringing#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;received=72.53.173.177;branch=z9hG4bK43bac235;rport=1024#015
+Record-Route: <sip:72.53.173.177;r2=on;lr=on;ftag=f98da0d6>#015
+Record-Route: <sip:127.0.0.1;r2=on;lr=on;ftag=f98da0d6>#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=f98da0d6#015
+To: ""Jenn Nagorski"" <sip:94252120@hpbx097.telecomsvc.com>;tag=3143535070#015
+Call-ID: 8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va#015
+CSeq: 43430701 INVITE#015
+Contact: <sip:94252120@10.0.0.245:5102>#015
+Allow: INVITE, INFO, PRACK, ACK, BYE, CANCEL, OPTIONS, NOTIFY, REGISTER, SUBSCRIBE, REFER, PUBLISH, UPDATE, MESSAGE#015
+User-Agent: Yealink SIP-T57W 96.86.107.8#015
+Allow-Events: talk,hold,conference,refer,check-sync#015
+Content-Length: 0#015
+#015"
+b2bfull,2025-11-14T12:07:15.437448-08:00,info,1346916,CALL,,on_sip_180_ringing: task_id=1074225503; code: 180(Ringing)
+b2bfull,2025-11-14T12:07:15.437465-08:00,info,1346916,CALL.FSM,,LEAVING STATE   : events::Xfer_calling
+b2bfull,2025-11-14T12:07:15.437482-08:00,info,1346916,CALL.FSM,,"ENTER TRANSITION: events::Xfer_calling::call_ring(sip::task_id task_id, sip::transaction_id txn_id, const sip::response_ptr& msg)"
+b2bfull,2025-11-14T12:07:15.437524-08:00,info,1346916,CALL,,fsm_mark_sip_task_as_answered: 
+b2bfull,2025-11-14T12:07:15.437557-08:00,info,1346916,CALL,,fsm_process_18x_in_xfer: BEGIN
+b2bfull,2025-11-14T12:07:15.437572-08:00,info,1346916,CALL.FSM,,"EXIT TRANSITION : events::Xfer_calling::call_ring(sip::task_id task_id, sip::transaction_id txn_id, const sip::response_ptr& msg)"
+b2bfull,2025-11-14T12:07:15.437588-08:00,info,1346916,CALL.FSM,,ENTER STATE     : events::Xfer_calling
+b2bfull,2025-11-14T12:07:15.462909-08:00,info,1346920,ENGINE,,umsctl_handler: srtpp: SESSION_READY_MESSAGE : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; id=d8f9dee5-632f-4cd8-9cc0-533f4f32b0d0
+b2bfull,2025-11-14T12:07:15.462952-08:00,info,1346916,CALL.FSM,,LEAVING STATE   : events::Default
+b2bfull,2025-11-14T12:07:15.634199-08:00,info,1346912,SIP.TRANSP.MSG,,"sip_call_id=fd9e4384-ef03-4a14-98b4-495c0e5e8587@hpbx097-1.va;
+> Protocol: UDP
+> received from: 127.0.0.1:5060
+> received to:   72.53.173.177:1024
+> size: 744 bytes
+SIP/2.0 180 Ringing#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;received=72.53.173.177;branch=z9hG4bKc7c166b1;rport=1024#015
+Record-Route: <sip:72.53.173.177;r2=on;lr=on;ftag=09824a73>#015
+Record-Route: <sip:127.0.0.1;r2=on;lr=on;ftag=09824a73>#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=09824a73#015
+To: ""Chris"" <sip:36706532@hpbx097.telecomsvc.com>;tag=1558326524#015
+Call-ID: fd9e4384-ef03-4a14-98b4-495c0e5e8587@hpbx097-1.va#015
+CSeq: 43430901 INVITE#015
+Contact: <sip:36706532@172.20.0.135:5100>#015
+Allow: INVITE, INFO, PRACK, ACK, BYE, CANCEL, OPTIONS, NOTIFY, REGISTER, SUBSCRIBE, REFER, PUBLISH, UPDATE, MESSAGE#015
+User-Agent: Yealink SIP-T57W 96.86.107.8#015
+Allow-Events: talk,hold,conference,refer,check-sync#015
+Content-Length: 0#015
+#015"
+b2bfull,2025-11-14T12:07:15.634430-08:00,info,1346916,CALL,,on_sip_180_ringing: task_id=1074225505; code: 180(Ringing)
+b2bfull,2025-11-14T12:07:15.634444-08:00,info,1346916,CALL.FSM,,LEAVING STATE   : events::Xfer_calling
+b2bfull,2025-11-14T12:07:15.634460-08:00,info,1346916,CALL.FSM,,"ENTER TRANSITION: events::Xfer_calling::call_ring(sip::task_id task_id, sip::transaction_id txn_id, const sip::response_ptr& msg)"
+b2bfull,2025-11-14T12:07:15.634475-08:00,info,1346916,CALL,,fsm_mark_sip_task_as_answered: 
+b2bfull,2025-11-14T12:07:15.634490-08:00,info,1346916,CALL,,fsm_process_18x_in_xfer: BEGIN
+b2bfull,2025-11-14T12:07:15.634518-08:00,info,1346916,CALL.FSM,,"EXIT TRANSITION : events::Xfer_calling::call_ring(sip::task_id task_id, sip::transaction_id txn_id, const sip::response_ptr& msg)"
+b2bfull,2025-11-14T12:07:15.634534-08:00,info,1346916,CALL.FSM,,ENTER STATE     : events::Xfer_calling
+b2bfull,2025-11-14T12:07:15.746045-08:00,info,1346912,SIP.TRANSP.MSG,,"sip_call_id=7a89dba0-713d-44ca-91ea-5aa624d23a84@hpbx097-1.va;
+> Protocol: UDP
+> received from: 127.0.0.1:5060
+> received to:   72.53.173.177:1024
+> size: 741 bytes
+SIP/2.0 180 Ringing#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;received=72.53.173.177;branch=z9hG4bK4d06d0fd;rport=1024#015
+Record-Route: <sip:72.53.173.177;r2=on;lr=on;ftag=113f5292>#015
+Record-Route: <sip:127.0.0.1;r2=on;lr=on;ftag=113f5292>#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=113f5292#015
+To: ""Matt"" <sip:25324658@hpbx097.telecomsvc.com>;tag=1245164956#015
+Call-ID: 7a89dba0-713d-44ca-91ea-5aa624d23a84@hpbx097-1.va#015
+CSeq: 43430801 INVITE#015
+Contact: <sip:25324658@10.0.0.200:5104>#015
+Allow: INVITE, INFO, PRACK, ACK, BYE, CANCEL, OPTIONS, NOTIFY, REGISTER, SUBSCRIBE, REFER, PUBLISH, UPDATE, MESSAGE#015
+User-Agent: Yealink SIP-T54W 96.86.107.8#015
+Allow-Events: talk,hold,conference,refer,check-sync#015
+Content-Length: 0#015
+#015"
+b2bfull,2025-11-14T12:07:15.746147-08:00,info,1346912,SIP.TRANSP.MSG,,"sip_call_id=07ae0296-ef44-438b-af2f-09475990cf7a@hpbx097-1.va;
+> Protocol: UDP
+> received from: 127.0.0.1:5060
+> received to:   72.53.173.177:1024
+> size: 741 bytes
+SIP/2.0 180 Ringing#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;received=72.53.173.177;branch=z9hG4bK1dafcc2e;rport=1024#015
+Record-Route: <sip:72.53.173.177;r2=on;lr=on;ftag=8fc06181>#015
+Record-Route: <sip:127.0.0.1;r2=on;lr=on;ftag=8fc06181>#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=8fc06181#015
+To: ""Shop"" <sip:39290171@hpbx097.telecomsvc.com>;tag=1253566347#015
+Call-ID: 07ae0296-ef44-438b-af2f-09475990cf7a@hpbx097-1.va#015
+CSeq: 43430501 INVITE#015
+Contact: <sip:39290171@10.0.0.214:5103>#015
+Allow: INVITE, INFO, PRACK, ACK, BYE, CANCEL, OPTIONS, NOTIFY, REGISTER, SUBSCRIBE, REFER, PUBLISH, UPDATE, MESSAGE#015
+User-Agent: Yealink SIP-T54W 96.86.107.8#015
+Allow-Events: talk,hold,conference,refer,check-sync#015
+Content-Length: 0#015
+#015"
+b2bfull,2025-11-14T12:07:15.746286-08:00,info,1346916,CALL,,on_sip_180_ringing: task_id=1074225504; code: 180(Ringing)
+b2bfull,2025-11-14T12:07:15.746333-08:00,info,1346916,CALL.FSM,,LEAVING STATE   : events::Xfer_calling
+b2bfull,2025-11-14T12:07:15.746368-08:00,info,1346916,CALL.FSM,,"ENTER TRANSITION: events::Xfer_calling::call_ring(sip::task_id task_id, sip::transaction_id txn_id, const sip::response_ptr& msg)"
+b2bfull,2025-11-14T12:07:15.746386-08:00,info,1346916,CALL,,fsm_mark_sip_task_as_answered: 
+b2bfull,2025-11-14T12:07:15.746403-08:00,info,1346916,CALL,,fsm_process_18x_in_xfer: BEGIN
+b2bfull,2025-11-14T12:07:15.746419-08:00,info,1346916,CALL.FSM,,"EXIT TRANSITION : events::Xfer_calling::call_ring(sip::task_id task_id, sip::transaction_id txn_id, const sip::response_ptr& msg)"
+b2bfull,2025-11-14T12:07:15.746436-08:00,info,1346916,CALL.FSM,,ENTER STATE     : events::Xfer_calling
+b2bfull,2025-11-14T12:07:15.746453-08:00,info,1346916,CALL,,on_sip_180_ringing: task_id=1074225501; code: 180(Ringing)
+b2bfull,2025-11-14T12:07:15.746472-08:00,info,1346916,CALL.FSM,,LEAVING STATE   : events::Xfer_calling
+b2bfull,2025-11-14T12:07:15.746494-08:00,info,1346916,CALL.FSM,,"ENTER TRANSITION: events::Xfer_calling::call_ring(sip::task_id task_id, sip::transaction_id txn_id, const sip::response_ptr& msg)"
+b2bfull,2025-11-14T12:07:15.746512-08:00,info,1346916,CALL,,fsm_mark_sip_task_as_answered: 
+b2bfull,2025-11-14T12:07:15.746536-08:00,info,1346916,CALL,,fsm_process_18x_in_xfer: BEGIN
+b2bfull,2025-11-14T12:07:15.746552-08:00,info,1346916,CALL.FSM,,"EXIT TRANSITION : events::Xfer_calling::call_ring(sip::task_id task_id, sip::transaction_id txn_id, const sip::response_ptr& msg)"
+b2bfull,2025-11-14T12:07:15.746569-08:00,info,1346916,CALL.FSM,,ENTER STATE     : events::Xfer_calling
+b2bfull,2025-11-14T12:07:17.516297-08:00,info,1346912,SIP.TRANSP.MSG,,"sip_call_id=fd7123a6-0578-404c-a630-d71ca84020c5@hpbx097-1.va;
+> Protocol: UDP
+> received from: 127.0.0.1:5060
+> received to:   72.53.173.177:1024
+> size: 736 bytes
+SIP/2.0 180 Ringing#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;rport=1024;received=72.53.173.177;branch=z9hG4bK89b7b583#015
+Record-Route: <sip:72.53.173.177:5061;transport=tls;lr;r2=on;ftag=9e73a909>#015
+Record-Route: <sip:127.0.0.1;lr;r2=on;ftag=9e73a909>#015
+Call-ID: fd7123a6-0578-404c-a630-d71ca84020c5@hpbx097-1.va#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=9e73a909#015
+To: ""Jenn Nagorski"" <sip:86205401@hpbx097.telecomsvc.com>;tag=F291D67B-A0B0-4464-B23E-B03072E582F4#015
+CSeq: 43430601 INVITE#015
+Contact: <sip:86205401@104.193.152.2:61728;transport=TLS;ob>#015
+Allow: PRACK, INVITE, ACK, BYE, CANCEL, UPDATE, INFO, SUBSCRIBE, NOTIFY, REFER, MESSAGE, OPTIONS#015
+Content-Length:  0#015
+Server: Unite/2.34.0.7049 (iOS; USip)#015
+#015"
+b2bfull,2025-11-14T12:07:17.516554-08:00,info,1346916,CALL,,on_sip_180_ringing: task_id=1074225502; code: 180(Ringing)
+b2bfull,2025-11-14T12:07:17.516580-08:00,info,1346916,CALL.FSM,,LEAVING STATE   : events::Xfer_calling
+b2bfull,2025-11-14T12:07:17.516598-08:00,info,1346916,CALL.FSM,,"ENTER TRANSITION: events::Xfer_calling::call_ring(sip::task_id task_id, sip::transaction_id txn_id, const sip::response_ptr& msg)"
+b2bfull,2025-11-14T12:07:17.516641-08:00,info,1346916,CALL,,fsm_mark_sip_task_as_answered: 
+b2bfull,2025-11-14T12:07:17.516672-08:00,info,1346916,CALL,,fsm_process_18x_in_xfer: BEGIN
+b2bfull,2025-11-14T12:07:17.516693-08:00,info,1346916,CALL.FSM,,"EXIT TRANSITION : events::Xfer_calling::call_ring(sip::task_id task_id, sip::transaction_id txn_id, const sip::response_ptr& msg)"
+b2bfull,2025-11-14T12:07:17.516718-08:00,info,1346916,CALL.FSM,,ENTER STATE     : events::Xfer_calling
+b2bfull,2025-11-14T12:07:23.018479-08:00,info,1346912,SIP.TRANSP.MSG,,"sip_call_id=8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va;
+> Protocol: UDP
+> received from: 127.0.0.1:5060
+> received to:   72.53.173.177:1024
+> size: 1038 bytes
+SIP/2.0 200 OK#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;received=72.53.173.177;branch=z9hG4bK43bac235;rport=1024#015
+Record-Route: <sip:72.53.173.177;r2=on;lr=on;ftag=f98da0d6>#015
+Record-Route: <sip:127.0.0.1;r2=on;lr=on;ftag=f98da0d6>#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=f98da0d6#015
+To: ""Jenn Nagorski"" <sip:94252120@hpbx097.telecomsvc.com>;tag=3143535070#015
+Call-ID: 8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va#015
+CSeq: 43430701 INVITE#015
+Contact: <sip:94252120@10.0.0.245:5102;alias=104.193.152.2~5102~1>#015
+Content-Type: application/sdp#015
+Allow: INVITE, INFO, PRACK, ACK, BYE, CANCEL, OPTIONS, NOTIFY, REGISTER, SUBSCRIBE, REFER, PUBLISH, UPDATE, MESSAGE#015
+User-Agent: Yealink SIP-T57W 96.86.107.8#015
+Allow-Events: talk,hold,conference,refer,check-sync#015
+Supported: replaces#015
+Content-Length: 212#015
+#015
+v=0#015
+o=- 20549 20549 IN IP4 104.193.152.2#015
+s=SDP data#015
+c=IN IP4 104.193.152.2#015
+t=0 0#015
+m=audio 4906 RTP/AVP 0 101#015
+a=rtpmap:0 PCMU/8000#015
+a=ptime:20#015
+a=rtpmap:101 telephone-event/8000#015
+a=fmtp:101 0-15#015
+a=sendrecv#015"
+b2bfull,2025-11-14T12:07:23.018928-08:00,info,1346916,CALL,,on_sip_200_ok: task_id=1074225503; code: 200(OK)
+b2bfull,2025-11-14T12:07:23.018956-08:00,info,1346916,CALL.FSM,,LEAVING STATE   : events::Xfer_calling
+b2bfull,2025-11-14T12:07:23.018978-08:00,info,1346916,CALL.FSM,,"ENTER TRANSITION: events::Xfer_calling::sip_200ok(sip::task_id task_id, sip::transaction_id txn_id, const sip::response_ptr& msg)"
+b2bfull,2025-11-14T12:07:23.019004-08:00,info,1346916,CALL,,fsm_commit_right_leg: task_id = 1074225503
+b2bfull,2025-11-14T12:07:23.019581-08:00,info,1346916,CALL,,clear_in_progress: BEGIN
+b2bfull,2025-11-14T12:07:23.019631-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_INFO : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; gid=e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:4:1; org_id=1162; leid=1428213; state=CS_FINISHED; from=+16126766500; from_dn=[SPAM]TWIN,FourPointO; from_device_id=; from_iacct=0; from_device_type=6; from_location=LOC_EXTERNAL; to=103; to_dn=Shop; to_device_id=39290171; to_iacct=21478; to_device_type=0; to_location=LOC_INTERNAL; audio=-1; reason=CALL_ANSWERED_ELSEWHERE; call_type=0; x_feature=[call_type=1; spam_level=spam; hg_name=FourPointO; hg_client_name=[SPAM]TWIN CITIES,MN; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified_caller=1; cc_autoanswer=false; unknown_params[original_to_account_id:21468,original_to_did:+19528732362,original_to_dn:FourPointO]]; srtpp_jid=srtpp; diversion=[did=; display_name=; reason=; account_id=0]; from sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30; to sip_call_id=07ae0296-ef44-438b-af2f-09475990cf7a@hpbx097-1.va;}  to=""(all)"" cmd_id=8fd4ad39-6323-472d-9576-7a59b1c9e94d;"
+b2bfull,2025-11-14T12:07:23.019996-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_HISTORY_DATA_MESSAGE : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; call_gid=e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:4:1; linked_call_id=; org_id=1162; org_leid=1428213; state=CS_FINISHED; is_video=false; from=[USER_DATA : sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30; number=+16126766500; dn=[SPAM]TWIN,FourPointO; acct_id=0; device_id=; device_type=6; sip_user_agent=AccessLine SIP Gateway/vco-2025.2.0]; to=[USER_DATA : sip_call_id=07ae0296-ef44-438b-af2f-09475990cf7a@hpbx097-1.va; number=103; dn=Shop; acct_id=21478; device_id=39290171; device_type=0; sip_user_agent=Yealink SIP-T54W 96.86.107.8]; start_time=2025-11-14T20:07:15Z; connect_time=2025-11-14T20:07:15Z; finish_time=2025-11-14T20:07:23Z; duration=0; reason=CALL_ANSWERED_ELSEWHERE; hg_xfer_account=21468; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified=1; ss_org_id=; spam_level=spam; call_type=0; diversion=[did=; display_name=; reason=; account_id=0]; x_feature=[call_type=1; spam_level=spam; hg_name=FourPointO; hg_client_name=[SPAM]TWIN CITIES,MN; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified_caller=1; cc_autoanswer=false; unknown_params[]]}  to=""(historian)"" cmd_id=2f4eb657-eac2-40ff-baee-22c8fd933088;"
+b2bfull,2025-11-14T12:07:23.020051-08:00,info,1346916,UMSCTL.PKT,,"Sending {PUSHD_CANCEL_MESSAGE : device_id=86205401; call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; sip_call_id=fd7123a6-0578-404c-a630-d71ca84020c5@hpbx097-1.va;}  to=""(pushd)"" cmd_id=878f9703-b2cc-44fb-a02a-75cad90b4258;"
+b2bfull,2025-11-14T12:07:23.020114-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_INFO : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; gid=e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:4:2; org_id=1162; leid=1428213; state=CS_FINISHED; from=+16126766500; from_dn=[SPAM]TWIN,FourPointO; from_device_id=; from_iacct=0; from_device_type=6; from_location=LOC_EXTERNAL; to=102; to_dn=Jenn Nagorski; to_device_id=86205401; to_iacct=21480; to_device_type=7; to_location=LOC_INTERNAL; audio=-1; reason=CALL_ANSWERED_ELSEWHERE; call_type=0; x_feature=[call_type=1; spam_level=spam; hg_name=FourPointO; hg_client_name=[SPAM]TWIN CITIES,MN; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified_caller=1; cc_autoanswer=false; unknown_params[original_to_dn:FourPointO,original_to_did:+19528732362,original_to_account_id:21468]]; srtpp_jid=srtpp; diversion=[did=; display_name=; reason=; account_id=0]; from sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30; to sip_call_id=fd7123a6-0578-404c-a630-d71ca84020c5@hpbx097-1.va;}  to=""(all)"" cmd_id=d0741a23-ca4e-4971-a492-85b6d05684c5;"
+b2bfull,2025-11-14T12:07:23.020148-08:00,info,1346910,SIP.TRANSP.MSG,,"sip_call_id=07ae0296-ef44-438b-af2f-09475990cf7a@hpbx097-1.va;
+> Protocol: UDP
+> send from: 72.53.173.177:1024
+> send to:   127.0.0.1:5060
+> size: 504
+CANCEL sip:39290171@127.0.0.1:5060 SIP/2.0#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;branch=z9hG4bK1dafcc2e;rport=0#015
+Call-ID: 07ae0296-ef44-438b-af2f-09475990cf7a@hpbx097-1.va#015
+CSeq: 43430501 CANCEL#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=8fc06181#015
+To: ""Shop"" <sip:39290171@hpbx097.telecomsvc.com>#015
+Cisco-Guid: 1908add8-8b54-4ebc-a144-bf8b59bd438f#015
+Reason: SIP;cause=200;text=""Answered elsewhere""#015
+Contact: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@72.53.173.177:1024>#015
+#015"
+b2bfull,2025-11-14T12:07:23.020195-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_HISTORY_DATA_MESSAGE : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; call_gid=e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:4:2; linked_call_id=; org_id=1162; org_leid=1428213; state=CS_FINISHED; is_video=false; from=[USER_DATA : sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30; number=+16126766500; dn=[SPAM]TWIN,FourPointO; acct_id=0; device_id=; device_type=6; sip_user_agent=AccessLine SIP Gateway/vco-2025.2.0]; to=[USER_DATA : sip_call_id=fd7123a6-0578-404c-a630-d71ca84020c5@hpbx097-1.va; number=102; dn=Jenn Nagorski; acct_id=21480; device_id=86205401; device_type=7; sip_user_agent=Unite/2.34.0.7049 (iOS; USip)]; start_time=2025-11-14T20:07:15Z; connect_time=2025-11-14T20:07:15Z; finish_time=2025-11-14T20:07:23Z; duration=0; reason=CALL_ANSWERED_ELSEWHERE; hg_xfer_account=21468; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified=1; ss_org_id=; spam_level=spam; call_type=0; diversion=[did=; display_name=; reason=; account_id=0]; x_feature=[call_type=1; spam_level=spam; hg_name=FourPointO; hg_client_name=[SPAM]TWIN CITIES,MN; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified_caller=1; cc_autoanswer=false; unknown_params[]]}  to=""(historian)"" cmd_id=7580bb0b-5ac0-4b5c-b2ab-ae5015fffefd;"
+b2bfull,2025-11-14T12:07:23.020656-08:00,info,1346910,SIP.TRANSP.MSG,,"sip_call_id=8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va;
+> Protocol: UDP
+> send from: 72.53.173.177:1024
+> send to:   127.0.0.1:5060
+> size: 567
+ACK sip:94252120@10.0.0.245:5102;alias=104.193.152.2~5102~1 SIP/2.0#015
+Route: <sip:127.0.0.1;r2=on;lr=on;ftag=f98da0d6>, <sip:72.53.173.177;r2=on;lr=on;ftag=f98da0d6>#015
+To: ""Jenn Nagorski"" <sip:94252120@hpbx097.telecomsvc.com>;tag=3143535070#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=f98da0d6#015
+Call-ID: 8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va#015
+CSeq: 43430701 ACK#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;branch=z9hG4bK43bac235;rport=0#015
+Content-Length: 0#015
+Contact: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@72.53.173.177:1024>#015
+#015"
+b2bfull,2025-11-14T12:07:23.020704-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_INFO : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; gid=e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:4:4; org_id=1162; leid=1428213; state=CS_FINISHED; from=+16126766500; from_dn=[SPAM]TWIN,FourPointO; from_device_id=; from_iacct=0; from_device_type=6; from_location=LOC_EXTERNAL; to=104; to_dn=Matt; to_device_id=25324658; to_iacct=21482; to_device_type=0; to_location=LOC_INTERNAL; audio=-1; reason=CALL_ANSWERED_ELSEWHERE; call_type=0; x_feature=[call_type=1; spam_level=spam; hg_name=FourPointO; hg_client_name=[SPAM]TWIN CITIES,MN; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified_caller=1; cc_autoanswer=false; unknown_params[original_to_dn:FourPointO,original_to_account_id:21468,original_to_did:+19528732362]]; srtpp_jid=srtpp; diversion=[did=; display_name=; reason=; account_id=0]; from sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30; to sip_call_id=7a89dba0-713d-44ca-91ea-5aa624d23a84@hpbx097-1.va;}  to=""(all)"" cmd_id=4df668d9-40fe-403b-bf5d-ca67d79188a1;"
+b2bfull,2025-11-14T12:07:23.020749-08:00,info,1346910,SIP.TRANSP.MSG,,"sip_call_id=8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va;
+> Protocol: UDP
+> send from: 72.53.173.177:1024
+> send to:   127.0.0.1:5060
+> size: 567
+ACK sip:94252120@10.0.0.245:5102;alias=104.193.152.2~5102~1 SIP/2.0#015
+Route: <sip:127.0.0.1;r2=on;lr=on;ftag=f98da0d6>, <sip:72.53.173.177;r2=on;lr=on;ftag=f98da0d6>#015
+To: ""Jenn Nagorski"" <sip:94252120@hpbx097.telecomsvc.com>;tag=3143535070#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=f98da0d6#015
+Call-ID: 8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va#015
+CSeq: 43430701 ACK#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;branch=z9hG4bK43bac235;rport=0#015
+Content-Length: 0#015
+Contact: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@72.53.173.177:1024>#015
+#015"
+b2bfull,2025-11-14T12:07:23.020779-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_HISTORY_DATA_MESSAGE : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; call_gid=e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:4:4; linked_call_id=; org_id=1162; org_leid=1428213; state=CS_FINISHED; is_video=false; from=[USER_DATA : sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30; number=+16126766500; dn=[SPAM]TWIN,FourPointO; acct_id=0; device_id=; device_type=6; sip_user_agent=AccessLine SIP Gateway/vco-2025.2.0]; to=[USER_DATA : sip_call_id=7a89dba0-713d-44ca-91ea-5aa624d23a84@hpbx097-1.va; number=104; dn=Matt; acct_id=21482; device_id=25324658; device_type=0; sip_user_agent=Yealink SIP-T54W 96.86.107.8]; start_time=2025-11-14T20:07:15Z; connect_time=2025-11-14T20:07:15Z; finish_time=2025-11-14T20:07:23Z; duration=0; reason=CALL_ANSWERED_ELSEWHERE; hg_xfer_account=21468; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified=1; ss_org_id=; spam_level=spam; call_type=0; diversion=[did=; display_name=; reason=; account_id=0]; x_feature=[call_type=1; spam_level=spam; hg_name=FourPointO; hg_client_name=[SPAM]TWIN CITIES,MN; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified_caller=1; cc_autoanswer=false; unknown_params[]]}  to=""(historian)"" cmd_id=ac92a4d1-8129-4630-9ca2-cfbf28f6516e;"
+b2bfull,2025-11-14T12:07:23.020803-08:00,info,1346910,SIP.TRANSP.MSG,,"sip_call_id=8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va;
+> Protocol: UDP
+> send from: 72.53.173.177:1024
+> send to:   127.0.0.1:5060
+> size: 567
+ACK sip:94252120@10.0.0.245:5102;alias=104.193.152.2~5102~1 SIP/2.0#015
+Route: <sip:127.0.0.1;r2=on;lr=on;ftag=f98da0d6>, <sip:72.53.173.177;r2=on;lr=on;ftag=f98da0d6>#015
+To: ""Jenn Nagorski"" <sip:94252120@hpbx097.telecomsvc.com>;tag=3143535070#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=f98da0d6#015
+Call-ID: 8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va#015
+CSeq: 43430701 ACK#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;branch=z9hG4bK43bac235;rport=0#015
+Content-Length: 0#015
+Contact: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@72.53.173.177:1024>#015
+#015"
+b2bfull,2025-11-14T12:07:23.021242-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_INFO : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; gid=e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:4:5; org_id=1162; leid=1428213; state=CS_FINISHED; from=+16126766500; from_dn=[SPAM]TWIN,FourPointO; from_device_id=; from_iacct=0; from_device_type=6; from_location=LOC_EXTERNAL; to=100; to_dn=Chris; to_device_id=36706532; to_iacct=47120; to_device_type=0; to_location=LOC_INTERNAL; audio=-1; reason=CALL_ANSWERED_ELSEWHERE; call_type=0; x_feature=[call_type=1; spam_level=spam; hg_name=FourPointO; hg_client_name=[SPAM]TWIN CITIES,MN; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified_caller=1; cc_autoanswer=false; unknown_params[original_to_did:+19528732362,original_to_account_id:21468,original_to_dn:FourPointO]]; srtpp_jid=srtpp; diversion=[did=; display_name=; reason=; account_id=0]; from sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30; to sip_call_id=fd9e4384-ef03-4a14-98b4-495c0e5e8587@hpbx097-1.va;}  to=""(all)"" cmd_id=f73b59c0-16db-4897-b21e-17c5103281a7;"
+b2bfull,2025-11-14T12:07:23.021339-08:00,info,1346912,SIP.TRANSP.MSG,,"sip_call_id=07ae0296-ef44-438b-af2f-09475990cf7a@hpbx097-1.va;
+> Protocol: UDP
+> received from: 127.0.0.1:5060
+> received to:   72.53.173.177:1024
+> size: 423 bytes
+SIP/2.0 200 canceling#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;branch=z9hG4bK1dafcc2e;rport=1024;received=72.53.173.177#015
+Call-ID: 07ae0296-ef44-438b-af2f-09475990cf7a@hpbx097-1.va#015
+CSeq: 43430501 CANCEL#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=8fc06181#015
+To: ""Shop"" <sip:39290171@hpbx097.telecomsvc.com>;tag=7d0c393cbc1b96593356d722aea9b56b-b36126dc#015
+Server: HPBX proxy#015
+Content-Length: 0#015
+#015"
+b2bfull,2025-11-14T12:07:23.021388-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_HISTORY_DATA_MESSAGE : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; call_gid=e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:4:5; linked_call_id=; org_id=1162; org_leid=1428213; state=CS_FINISHED; is_video=false; from=[USER_DATA : sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30; number=+16126766500; dn=[SPAM]TWIN,FourPointO; acct_id=0; device_id=; device_type=6; sip_user_agent=AccessLine SIP Gateway/vco-2025.2.0]; to=[USER_DATA : sip_call_id=fd9e4384-ef03-4a14-98b4-495c0e5e8587@hpbx097-1.va; number=100; dn=Chris; acct_id=47120; device_id=36706532; device_type=0; sip_user_agent=Yealink SIP-T57W 96.86.107.8]; start_time=2025-11-14T20:07:15Z; connect_time=2025-11-14T20:07:15Z; finish_time=2025-11-14T20:07:23Z; duration=0; reason=CALL_ANSWERED_ELSEWHERE; hg_xfer_account=21468; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified=1; ss_org_id=; spam_level=spam; call_type=0; diversion=[did=; display_name=; reason=; account_id=0]; x_feature=[call_type=1; spam_level=spam; hg_name=FourPointO; hg_client_name=[SPAM]TWIN CITIES,MN; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified_caller=1; cc_autoanswer=false; unknown_params[]]}  to=""(historian)"" cmd_id=eff157d3-df3f-4543-8589-2aaffc8e9b83;"
+b2bfull,2025-11-14T12:07:23.021477-08:00,info,1346916,CALL,,clear_in_progress: END
+b2bfull,2025-11-14T12:07:23.021579-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_INFO : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; gid=e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:3:1; org_id=1162; leid=1428213; state=CS_FINISHED; from=+16126766500; from_dn=[SPAM]TWIN CITIES,MN; from_device_id=; from_iacct=0; from_device_type=6; from_location=LOC_EXTERNAL; to=+19528732362; to_dn=FourPointO; to_device_id=a77965685; to_iacct=21468; to_device_type=5; to_location=LOC_INTERNAL; audio=0; reason=CALL_TRANSFERED; call_type=0; x_feature=[call_type=0; spam_level=spam; hg_name=; hg_client_name=; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified_caller=1; cc_autoanswer=false; unknown_params[original_to_dn:FourPointO,original_to_account_id:21468,original_to_did:+19528732362]]; srtpp_jid=srtpp; diversion=[did=; display_name=; reason=; account_id=0]; from sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30; to sip_call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va;}  to=""(all)"" cmd_id=da82955f-aaac-4cbf-9d00-1fd823510741;"
+b2bfull,2025-11-14T12:07:23.021674-08:00,info,1346910,SIP.TRANSP.MSG,,"sip_call_id=fd7123a6-0578-404c-a630-d71ca84020c5@hpbx097-1.va;
+> Protocol: UDP
+> send from: 72.53.173.177:1024
+> send to:   127.0.0.1:5060
+> size: 533
+CANCEL sip:86205401@127.0.0.1:5060 SIP/2.0#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;branch=z9hG4bK89b7b583;rport=0#015
+Call-ID: fd7123a6-0578-404c-a630-d71ca84020c5@hpbx097-1.va#015
+CSeq: 43430601 CANCEL#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=9e73a909#015
+To: ""Jenn Nagorski"" <sip:86205401@hpbx097.telecomsvc.com>#015
+Cisco-Guid: 1908add8-8b54-4ebc-a144-bf8b59bd438f#015
+P-Mobile-Dest: yes#015
+Reason: SIP;cause=200;text=""Answered elsewhere""#015
+Contact: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@72.53.173.177:1024>#015
+#015"
+b2bfull,2025-11-14T12:07:23.021698-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_HISTORY_DATA_MESSAGE : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; call_gid=e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:3:1; linked_call_id=; org_id=1162; org_leid=1428213; state=CS_FINISHED; is_video=false; from=[USER_DATA : sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30; number=+16126766500; dn=[SPAM]TWIN CITIES,MN; acct_id=0; device_id=; device_type=6; sip_user_agent=AccessLine SIP Gateway/vco-2025.2.0]; to=[USER_DATA : sip_call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va; number=+19528732362; dn=FourPointO; acct_id=21468; device_id=a77965685; device_type=5; sip_user_agent=]; start_time=2025-11-14T20:07:15Z; connect_time=2025-11-14T20:07:15Z; finish_time=2025-11-14T20:07:23Z; duration=8; reason=CALL_TRANSFERED; hg_xfer_account=0; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified=1; ss_org_id=; spam_level=spam; call_type=0; diversion=[did=; display_name=; reason=; account_id=0]; x_feature=[call_type=0; spam_level=spam; hg_name=; hg_client_name=; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified_caller=1; cc_autoanswer=false; unknown_params[]]}  to=""(historian)"" cmd_id=c885bc58-01ea-4bbd-8950-6032381f1591;"
+b2bfull,2025-11-14T12:07:23.021773-08:00,info,1346916,UMSCTL.SIP.LIB,,drop: call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va; task_id=2147562682; code: 487 sip_code: 487 sip_phrase: 
+b2bfull,2025-11-14T12:07:23.021835-08:00,info,1346916,UMSCTL.SIP.LIB,,drop: call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va; task_id=2147562682; state: Terminated transaction: 157045
+b2bfull,2025-11-14T12:07:23.022306-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_DROP_MESSAGE : call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va; transaction_id=157045; code=487; sip_code=487; sip_phrase=; drop_txn=0}  to=""(hg)"" cmd_id=f494c2a9-57a4-40c8-9faa-84ab12745333;"
+b2bfull,2025-11-14T12:07:23.022329-08:00,info,1346916,UMSCTL.SIP.LIB,,Task being ended call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va; task_id=2147562682;
+b2bfull,2025-11-14T12:07:23.022769-08:00,info,1346916,CALL,,on_leg_200_ok_received: device_type: pbx; last_200_ok_payload: 0
+b2bfull,2025-11-14T12:07:23.022872-08:00,info,1346916,CALL,,"fsm_commit_right_leg: [a out codec: (PCMU/0) in codec: (PCMU/0)/loc:72.53.173.177/ext:72.53.173.177:52608 accepted {(PCMU/0)}, rejected {}, , mode: STD, rtcp-fb: none,v out codec: - in codec: -/loc:72.53.173.177/ext:72.53.173.177:52612 accepted {}, rejected {}, , mode: STD, rtcp-fb: none], device type: pbx, faxing type: , late binding: 0; refer_detected=true"
+b2bfull,2025-11-14T12:07:23.022923-08:00,info,1346916,UMSCTL.PKT,,"Sending {SET_PEER_ADDRESS_MESSAGE : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; leg_number=1; from_another_farm=false; remote_addr=104.193.152.2; remote_port=4906; remote_port_v=0; rtcp_mux=false; rtcp_mux_v=false; mode=SM_RTP; mode_v=SM_RTP; nack_supported=false; nack_supported_v=false; peer=PEER [device_type=0; use_late_binding=false]; dtls=<empty>; dtls_v=<empty>; srtp=<empty>; srtp_v=<empty>}  to=""(srtpp)"" cmd_id=09abeedd-3f05-4e0e-aa3a-b123f27f2446;"
+b2bfull,2025-11-14T12:07:23.023084-08:00,info,1346916,CALL,,"fsm_commit_right_leg: END. FSM state: events::Xfer_calling/call_mode: regular, ""a77965685"" => """", router: 0-1, srtpp(ports: [a: 52606, v: 52610]/[a: 52608, v: 52612]), l(task_id=1074225500;, cnam: TWIN CITIES,MN, rtp: [a out codec: (PCMU/0) in codec: (PCMU/0)/loc:72.53.173.177/ext:72.53.173.177:52606 accepted {(PCMU/0),(PCMA/8),(G729/18, annexb=no)}, rejected {}, , mode: STD, rtcp-fb: none,v out codec: - in codec: -/loc:72.53.173.177/ext:72.53.173.177:52610 accepted {}, rejected {}, , mode: STD, rtcp-fb: none], device type: PSTN, faxing type: , late binding: 0), r(task_id=1074225503;, cnam: , rtp: [a out codec: (PCMU/0) in codec: (PCMU/0)/loc:72.53.173.177/ext:72.53.173.177:52608 accepted {(PCMU/0)}, rejected {}, , mode: STD, rtcp-fb: none,v out codec: - in codec: -/loc:72.53.173.177/ext:72.53.173.177:52612 accepted {}, rejected {}, , mode: STD, rtcp-fb: none], device type: pbx, faxing type: , late binding: 0),  state: sip_call_id=8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va, left_sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30, leid: 1428213, org_id: 1162, from(dn:[SPAM]TWIN,FourPointO,num:+16126766500,dev:/PSTN,acct:0,p_al_linkid:), to(dn:Jenn Nagorski,num:102,dev:94252120/pbx,acct:21480,p_al_linkid:), location(left:external,right:internal), language(left:,right:en-US,org:en-US), call_type=regular_call, hg_xfer_account=21468, start: 2025-Nov-14 20:07:15, connect: not-a-date-time, diversion: [did: , display name: , reason: , account_id: 0]; m_agent_customer_swapped=0"
+b2bfull,2025-11-14T12:07:23.022998-08:00,info,1346910,SIP.TRANSP.MSG,,"sip_call_id=7a89dba0-713d-44ca-91ea-5aa624d23a84@hpbx097-1.va;
+> Protocol: UDP
+> send from: 72.53.173.177:1024
+> send to:   127.0.0.1:5060
+> size: 504
+CANCEL sip:25324658@127.0.0.1:5060 SIP/2.0#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;branch=z9hG4bK4d06d0fd;rport=0#015
+Call-ID: 7a89dba0-713d-44ca-91ea-5aa624d23a84@hpbx097-1.va#015
+CSeq: 43430801 CANCEL#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=113f5292#015
+To: ""Matt"" <sip:25324658@hpbx097.telecomsvc.com>#015
+Cisco-Guid: 1908add8-8b54-4ebc-a144-bf8b59bd438f#015
+Reason: SIP;cause=200;text=""Answered elsewhere""#015
+Contact: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@72.53.173.177:1024>#015
+#015"
+b2bfull,2025-11-14T12:07:23.023115-08:00,info,1346912,SIP.TRANSP.MSG,,"sip_call_id=fd7123a6-0578-404c-a630-d71ca84020c5@hpbx097-1.va;
+> Protocol: UDP
+> received from: 127.0.0.1:5060
+> received to:   72.53.173.177:1024
+> size: 432 bytes
+SIP/2.0 200 canceling#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;branch=z9hG4bK89b7b583;rport=1024;received=72.53.173.177#015
+Call-ID: fd7123a6-0578-404c-a630-d71ca84020c5@hpbx097-1.va#015
+CSeq: 43430601 CANCEL#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=9e73a909#015
+To: ""Jenn Nagorski"" <sip:86205401@hpbx097.telecomsvc.com>;tag=7d0c393cbc1b96593356d722aea9b56b-1a715ff4#015
+Server: HPBX proxy#015
+Content-Length: 0#015
+#015"
+b2bfull,2025-11-14T12:07:23.023156-08:00,info,1346916,CALL,,fsm_complete_call: BEGIN
+b2bfull,2025-11-14T12:07:23.023178-08:00,info,1346916,CALL,,"check_legs_payloads: [a: (PCMU/0)/(PCMU/0), v: -/-], [a: (PCMU/0)/(PCMU/0), v: -/-]"
+b2bfull,2025-11-14T12:07:23.023205-08:00,info,1346916,CALL,,"check_legs_payloads: left: established, right: established, allowed transcoding type: NONE"
+b2bfull,2025-11-14T12:07:23.023235-08:00,info,1346916,CALL,,check_legs_payloads_ee: everything is Ok
+b2bfull,2025-11-14T12:07:23.023564-08:00,info,1346916,CALL,,check_trans_call: Checking call's trans-coding state
+b2bfull,2025-11-14T12:07:23.023614-08:00,info,1346916,CALL,,"check_trans_call: No trans-coding related changes are required:0/0:false:,-1/:-1"
+b2bfull,2025-11-14T12:07:23.023673-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_PARAMS_MESSAGE : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; sip_call_id=8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va; org_id=1162; i_account_1=0; i_account_2=21480; dn_1=[SPAM]TWIN,FourPointO; dn_2=Jenn Nagorski; number_1=+16126766500; number_2=102; dt_1=6; dt_2=0; cra_1=CR_NO; cra_2=CR_YES; recording_in_process_1=false; recording_in_process_2=false; transcription_enabled_1=false; transcription_enabled_2=false; stereo_cr=true; dtmf_suffix=; left_is_incoming=false; right_is_incoming=true; left_codec=(pt=0; dcn=<empty>; config=<empty>/<empty>); right_codec=(pt=0; dcn=<empty>; config=<empty>/<empty>); left_payload_v=-1; right_payload_v=-1; dynamic_codec_name_v=; transcoding_enabled=false; play_gcrb=false; language_1=; language_2=en-US; org_language=en-US; country_id_1=1; country_id_2=1; playlist_id_1=0; playlist_id_2=972; no_moh_1=false; no_moh_2=false; hg_xfer_data=HG TRANSFER: [i_account=0; rec_enabled=false; rwt_enabled=false; transcript_enabled=false; is_ccl=false; language=en-US]}  to=""(srtpp)"" cmd_id=5d631edf-5a65-4f00-b5bd-57770f1bf3b8;"
+b2bfull,2025-11-14T12:07:23.023712-08:00,info,1346916,CALL,,on_codec_negotiated: BEGIN
+b2bfull,2025-11-14T12:07:23.023743-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_INFO : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; gid=e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:4:3; org_id=1162; leid=1428213; state=CS_ESTABLISHED; from=+16126766500; from_dn=[SPAM]TWIN,FourPointO; from_device_id=; from_iacct=0; from_device_type=6; from_location=LOC_EXTERNAL; to=102; to_dn=Jenn Nagorski; to_device_id=94252120; to_iacct=21480; to_device_type=0; to_location=LOC_INTERNAL; audio=0; reason=UNDETERMINED; call_type=0; x_feature=[call_type=1; spam_level=spam; hg_name=FourPointO; hg_client_name=[SPAM]TWIN CITIES,MN; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified_caller=1; cc_autoanswer=false; unknown_params[original_to_did:+19528732362,original_to_account_id:21468,original_to_dn:FourPointO]]; srtpp_jid=srtpp; diversion=[did=; display_name=; reason=; account_id=0]; from sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30; to sip_call_id=8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va;}  to=""(all)"" cmd_id=eff68b57-3748-4d72-914e-0a0afb71d5f5;"
+b2bfull,2025-11-14T12:07:23.023859-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_HISTORY_DATA_MESSAGE : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; call_gid=e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:4:3; linked_call_id=; org_id=1162; org_leid=1428213; state=CS_ESTABLISHED; is_video=false; from=[USER_DATA : sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30; number=+16126766500; dn=[SPAM]TWIN,FourPointO; acct_id=0; device_id=; device_type=6; sip_user_agent=AccessLine SIP Gateway/vco-2025.2.0]; to=[USER_DATA : sip_call_id=8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va; number=102; dn=Jenn Nagorski; acct_id=21480; device_id=94252120; device_type=0; sip_user_agent=Yealink SIP-T57W 96.86.107.8]; start_time=2025-11-14T20:07:15Z; connect_time=2025-11-14T20:07:23Z; finish_time=2025-11-14T20:07:23Z; duration=0; reason=UNDETERMINED; hg_xfer_account=21468; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified=1; ss_org_id=; spam_level=spam; call_type=0; diversion=[did=; display_name=; reason=; account_id=0]; x_feature=[call_type=1; spam_level=spam; hg_name=FourPointO; hg_client_name=[SPAM]TWIN CITIES,MN; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified_caller=1; cc_autoanswer=false; unknown_params[]]}  to=""(historian)"" cmd_id=29941af0-e484-42b6-9a8d-e622b6e5845f;"
+b2bfull,2025-11-14T12:07:23.023829-08:00,info,1346912,SIP.TRANSP.MSG,,"sip_call_id=7a89dba0-713d-44ca-91ea-5aa624d23a84@hpbx097-1.va;
+> Protocol: UDP
+> received from: 127.0.0.1:5060
+> received to:   72.53.173.177:1024
+> size: 423 bytes
+SIP/2.0 200 canceling#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;branch=z9hG4bK4d06d0fd;rport=1024;received=72.53.173.177#015
+Call-ID: 7a89dba0-713d-44ca-91ea-5aa624d23a84@hpbx097-1.va#015
+CSeq: 43430801 CANCEL#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=113f5292#015
+To: ""Matt"" <sip:25324658@hpbx097.telecomsvc.com>;tag=7d0c393cbc1b96593356d722aea9b56b-ace2d590#015
+Server: HPBX proxy#015
+Content-Length: 0#015
+#015"
+b2bfull,2025-11-14T12:07:23.023922-08:00,info,1346916,CALL,,on_codec_negotiated: END
+b2bfull,2025-11-14T12:07:23.024041-08:00,info,1346916,CALL,,"fsm_complete_call: END. FSM state: events::Xfer_calling/call_mode: regular, ""a77965685"" => """", router: 0-1, srtpp(ports: [a: 52606, v: 52610]/[a: 52608, v: 52612]), l(task_id=1074225500;, cnam: TWIN CITIES,MN, rtp: [a out codec: (PCMU/0) in codec: (PCMU/0)/loc:72.53.173.177/ext:72.53.173.177:52606 accepted {(PCMU/0),(PCMA/8),(G729/18, annexb=no)}, rejected {}, , mode: STD, rtcp-fb: none,v out codec: - in codec: -/loc:72.53.173.177/ext:72.53.173.177:52610 accepted {}, rejected {}, , mode: STD, rtcp-fb: none], device type: PSTN, faxing type: , late binding: 0), r(task_id=1074225503;, cnam: , rtp: [a out codec: (PCMU/0) in codec: (PCMU/0)/loc:72.53.173.177/ext:72.53.173.177:52608 accepted {(PCMU/0)}, rejected {}, , mode: STD, rtcp-fb: none,v out codec: - in codec: -/loc:72.53.173.177/ext:72.53.173.177:52612 accepted {}, rejected {}, , mode: STD, rtcp-fb: none], device type: pbx, faxing type: , late binding: 0),  state: sip_call_id=8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va, left_sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30, leid: 1428213, org_id: 1162, from(dn:[SPAM]TWIN,FourPointO,num:+16126766500,dev:/PSTN,acct:0,p_al_linkid:), to(dn:Jenn Nagorski,num:102,dev:94252120/pbx,acct:21480,p_al_linkid:), location(left:external,right:internal), language(left:,right:en-US,org:en-US), call_type=regular_call, hg_xfer_account=21468, start: 2025-Nov-14 20:07:15, connect: 2025-Nov-14 20:07:23, diversion: [did: , display name: , reason: , account_id: 0]; m_agent_customer_swapped=0"
+b2bfull,2025-11-14T12:07:23.024080-08:00,info,1346916,CALL,,fsm_umsctl_report_xfer_success: 
+b2bfull,2025-11-14T12:07:23.024103-08:00,info,1346916,CALL,,report_transfer_cmd_result: reporting RC_OK transfer to UMSCTL cmd #0ee550a4-0f0c-48d7-8081-a69c8eafa1f9 to hg reason 0
+b2bfull,2025-11-14T12:07:23.024130-08:00,info,1346910,SIP.TRANSP.MSG,,"sip_call_id=fd9e4384-ef03-4a14-98b4-495c0e5e8587@hpbx097-1.va;
+> Protocol: UDP
+> send from: 72.53.173.177:1024
+> send to:   127.0.0.1:5060
+> size: 505
+CANCEL sip:36706532@127.0.0.1:5060 SIP/2.0#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;branch=z9hG4bKc7c166b1;rport=0#015
+Call-ID: fd9e4384-ef03-4a14-98b4-495c0e5e8587@hpbx097-1.va#015
+CSeq: 43430901 CANCEL#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=09824a73#015
+To: ""Chris"" <sip:36706532@hpbx097.telecomsvc.com>#015
+Cisco-Guid: 1908add8-8b54-4ebc-a144-bf8b59bd438f#015
+Reason: SIP;cause=200;text=""Answered elsewhere""#015
+Contact: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@72.53.173.177:1024>#015
+#015"
+b2bfull,2025-11-14T12:07:23.024220-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_INFO : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; gid=e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:4:3; org_id=1162; leid=1428213; state=CS_TRANSFER_OK; from=+16126766500; from_dn=[SPAM]TWIN,FourPointO; from_device_id=; from_iacct=0; from_device_type=6; from_location=LOC_EXTERNAL; to=102; to_dn=Jenn Nagorski; to_device_id=94252120; to_iacct=21480; to_device_type=0; to_location=LOC_INTERNAL; audio=0; reason=UNDETERMINED; call_type=0; x_feature=[call_type=1; spam_level=spam; hg_name=FourPointO; hg_client_name=[SPAM]TWIN CITIES,MN; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified_caller=1; cc_autoanswer=false; unknown_params[original_to_account_id:21468,original_to_dn:FourPointO,original_to_did:+19528732362]]; srtpp_jid=srtpp; diversion=[did=; display_name=; reason=; account_id=0]; from sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30; to sip_call_id=8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va;}  to=""(all)"" cmd_id=311c7ce0-6531-4179-9345-14eea8070914;"
+b2bfull,2025-11-14T12:07:23.024680-08:00,info,1346910,UMSCTL.SIP.LIB,,Task was ended call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va; task_id=2147562682;
+b2bfull,2025-11-14T12:07:23.024710-08:00,info,1346916,CALL.FSM,,"EXIT TRANSITION : events::Xfer_calling::sip_200ok(sip::task_id task_id, sip::transaction_id txn_id, const sip::response_ptr& msg)"
+b2bfull,2025-11-14T12:07:23.024824-08:00,info,1346910,UMSCTL.SIP.LIB,,Task was removed call_id=9a66d2bc-63e4-40f8-8c84-c8f2bb3a5ae8@hpbx097-1.va; task_id=2147562682;
+b2bfull,2025-11-14T12:07:23.024796-08:00,info,1346916,CALL.FSM,,ENTER STATE     : events::Xfer_calling
+b2bfull,2025-11-14T12:07:23.024879-08:00,info,1346916,CALL,,"on_sip_task_die: to remove: 2147562682, left:1074225500, right: 1074225503, in progress: 0 tasks, (paging)active listeners: 0"
+b2bfull,2025-11-14T12:07:23.026097-08:00,info,1346916,CALL.FSM,,LEAVING STATE   : events::Xfer_calling
+b2bfull,2025-11-14T12:07:23.026478-08:00,info,1346916,CALL,,"fsm_check_if_refer_action_needed: BEGIN; m_transfer_command=(nil); refer-replaces {replaces_active=0, call_that_runs_refer_replaces_timers=0, replaces_after_blind_transfer=0, leg_n=0, other_leg_n=0, port_a=0, port_v=0, replaced_dev_type=pbx, replaced_number=, replaced_device=, p_al_linkid=, new_from_account=0, new_from=, new_to_account=0, new_to=, replaces_supported=0, other_replaces_supported=0, replaces_task_list.size()=0}"
+b2bfull,2025-11-14T12:07:23.026545-08:00,info,1346916,CALL,,trace_supervised_transfer_support: fsm_check_if_refer_action_needed: leg_n 0 device type PSTN other leg 1 device type pbx; supervised_refer_allowed: false; refer_data: (nil); refer_detected: true; supervised_refer_supported: false; other supervised_refer_allowed: true; other refer_data: (nil); other refer_detected: true; other supervised_refer_supported: false
+b2bfull,2025-11-14T12:07:23.026565-08:00,info,1346916,CALL.FSM,,ENTER TRANSITION: events::Xfer_calling::check_if_refer_action_needed()
+b2bfull,2025-11-14T12:07:23.026587-08:00,info,1346916,CALL.FSM,,EXIT TRANSITION : events::Xfer_calling::check_if_refer_action_needed()
+b2bfull,2025-11-14T12:07:23.026632-08:00,info,1346912,SIP.TRANSP.MSG,,"sip_call_id=fd9e4384-ef03-4a14-98b4-495c0e5e8587@hpbx097-1.va;
+> Protocol: UDP
+> received from: 127.0.0.1:5060
+> received to:   72.53.173.177:1024
+> size: 424 bytes
+SIP/2.0 200 canceling#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;branch=z9hG4bKc7c166b1;rport=1024;received=72.53.173.177#015
+Call-ID: fd9e4384-ef03-4a14-98b4-495c0e5e8587@hpbx097-1.va#015
+CSeq: 43430901 CANCEL#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=09824a73#015
+To: ""Chris"" <sip:36706532@hpbx097.telecomsvc.com>;tag=7d0c393cbc1b96593356d722aea9b56b-dd27eb9d#015
+Server: HPBX proxy#015
+Content-Length: 0#015
+#015"
+b2bfull,2025-11-14T12:07:23.030287-08:00,info,1346916,CALL.FSM,,ENTER STATE     : events::Established
+b2bfull,2025-11-14T12:07:23.269281-08:00,info,1346912,SIP.TRANSP.MSG,,"sip_call_id=fd7123a6-0578-404c-a630-d71ca84020c5@hpbx097-1.va;
+> Protocol: UDP
+> received from: 127.0.0.1:5060
+> received to:   72.53.173.177:1024
+> size: 685 bytes
+SIP/2.0 487 Request Terminated#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;rport=1024;received=72.53.173.177;branch=z9hG4bK89b7b583#015
+Record-Route: <sip:72.53.173.177:5061;transport=tls;lr;r2=on;ftag=9e73a909>#015
+Record-Route: <sip:127.0.0.1;lr;r2=on;ftag=9e73a909>#015
+Call-ID: fd7123a6-0578-404c-a630-d71ca84020c5@hpbx097-1.va#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=9e73a909#015
+To: ""Jenn Nagorski"" <sip:86205401@hpbx097.telecomsvc.com>;tag=F291D67B-A0B0-4464-B23E-B03072E582F4#015
+CSeq: 43430601 INVITE#015
+Allow: PRACK, INVITE, ACK, BYE, CANCEL, UPDATE, INFO, SUBSCRIBE, NOTIFY, REFER, MESSAGE, OPTIONS#015
+Content-Length:  0#015
+Server: Unite/2.34.0.7049 (iOS; USip)#015
+#015"
+b2bfull,2025-11-14T12:07:23.269376-08:00,info,1346910,SIP.TRANSP.MSG,,"sip_call_id=fd7123a6-0578-404c-a630-d71ca84020c5@hpbx097-1.va;
+> Protocol: UDP
+> send from: 72.53.173.177:1024
+> send to:   127.0.0.1:5060
+> size: 468
+ACK sip:86205401@127.0.0.1:5060 SIP/2.0#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;branch=z9hG4bK89b7b583;rport=0#015
+Call-ID: fd7123a6-0578-404c-a630-d71ca84020c5@hpbx097-1.va#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=9e73a909#015
+To: ""Jenn Nagorski"" <sip:86205401@hpbx097.telecomsvc.com>;tag=F291D67B-A0B0-4464-B23E-B03072E582F4#015
+CSeq: 43430601 ACK#015
+Content-Length: 0#015
+Contact: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@72.53.173.177:1024>#015
+#015"
+b2bfull,2025-11-14T12:07:23.290943-08:00,info,1346912,SIP.TRANSP.MSG,,"sip_call_id=fd9e4384-ef03-4a14-98b4-495c0e5e8587@hpbx097-1.va;
+> Protocol: UDP
+> received from: 127.0.0.1:5060
+> received to:   72.53.173.177:1024
+> size: 423 bytes
+SIP/2.0 487 Request Cancelled#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;received=72.53.173.177;branch=z9hG4bKc7c166b1;rport=1024#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=09824a73#015
+To: ""Chris"" <sip:36706532@hpbx097.telecomsvc.com>;tag=1558326524#015
+Call-ID: fd9e4384-ef03-4a14-98b4-495c0e5e8587@hpbx097-1.va#015
+CSeq: 43430901 INVITE#015
+User-Agent: Yealink SIP-T57W 96.86.107.8#015
+Content-Length: 0#015
+#015"
+b2bfull,2025-11-14T12:07:23.292854-08:00,info,1346910,SIP.TRANSP.MSG,,"sip_call_id=fd9e4384-ef03-4a14-98b4-495c0e5e8587@hpbx097-1.va;
+> Protocol: UDP
+> send from: 72.53.173.177:1024
+> send to:   127.0.0.1:5060
+> size: 434
+ACK sip:36706532@127.0.0.1:5060 SIP/2.0#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;branch=z9hG4bKc7c166b1;rport=0#015
+Call-ID: fd9e4384-ef03-4a14-98b4-495c0e5e8587@hpbx097-1.va#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=09824a73#015
+To: ""Chris"" <sip:36706532@hpbx097.telecomsvc.com>;tag=1558326524#015
+CSeq: 43430901 ACK#015
+Content-Length: 0#015
+Contact: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@72.53.173.177:1024>#015
+#015"
+b2bfull,2025-11-14T12:07:23.390289-08:00,info,1346912,SIP.TRANSP.MSG,,"sip_call_id=7a89dba0-713d-44ca-91ea-5aa624d23a84@hpbx097-1.va;
+> Protocol: UDP
+> received from: 127.0.0.1:5060
+> received to:   72.53.173.177:1024
+> size: 422 bytes
+SIP/2.0 487 Request Cancelled#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;received=72.53.173.177;branch=z9hG4bK4d06d0fd;rport=1024#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=113f5292#015
+To: ""Matt"" <sip:25324658@hpbx097.telecomsvc.com>;tag=1245164956#015
+Call-ID: 7a89dba0-713d-44ca-91ea-5aa624d23a84@hpbx097-1.va#015
+CSeq: 43430801 INVITE#015
+User-Agent: Yealink SIP-T54W 96.86.107.8#015
+Content-Length: 0#015
+#015"
+b2bfull,2025-11-14T12:07:23.390331-08:00,info,1346912,SIP.TRANSP.MSG,,"sip_call_id=07ae0296-ef44-438b-af2f-09475990cf7a@hpbx097-1.va;
+> Protocol: UDP
+> received from: 127.0.0.1:5060
+> received to:   72.53.173.177:1024
+> size: 422 bytes
+SIP/2.0 487 Request Cancelled#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;received=72.53.173.177;branch=z9hG4bK1dafcc2e;rport=1024#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=8fc06181#015
+To: ""Shop"" <sip:39290171@hpbx097.telecomsvc.com>;tag=1253566347#015
+Call-ID: 07ae0296-ef44-438b-af2f-09475990cf7a@hpbx097-1.va#015
+CSeq: 43430501 INVITE#015
+User-Agent: Yealink SIP-T54W 96.86.107.8#015
+Content-Length: 0#015
+#015"
+b2bfull,2025-11-14T12:07:23.390380-08:00,info,1346910,SIP.TRANSP.MSG,,"sip_call_id=7a89dba0-713d-44ca-91ea-5aa624d23a84@hpbx097-1.va;
+> Protocol: UDP
+> send from: 72.53.173.177:1024
+> send to:   127.0.0.1:5060
+> size: 433
+ACK sip:25324658@127.0.0.1:5060 SIP/2.0#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;branch=z9hG4bK4d06d0fd;rport=0#015
+Call-ID: 7a89dba0-713d-44ca-91ea-5aa624d23a84@hpbx097-1.va#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=113f5292#015
+To: ""Matt"" <sip:25324658@hpbx097.telecomsvc.com>;tag=1245164956#015
+CSeq: 43430801 ACK#015
+Content-Length: 0#015
+Contact: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@72.53.173.177:1024>#015
+#015"
+b2bfull,2025-11-14T12:07:23.390425-08:00,info,1346910,SIP.TRANSP.MSG,,"sip_call_id=07ae0296-ef44-438b-af2f-09475990cf7a@hpbx097-1.va;
+> Protocol: UDP
+> send from: 72.53.173.177:1024
+> send to:   127.0.0.1:5060
+> size: 433
+ACK sip:39290171@127.0.0.1:5060 SIP/2.0#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;branch=z9hG4bK1dafcc2e;rport=0#015
+Call-ID: 07ae0296-ef44-438b-af2f-09475990cf7a@hpbx097-1.va#015
+From: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=8fc06181#015
+To: ""Shop"" <sip:39290171@hpbx097.telecomsvc.com>;tag=1253566347#015
+CSeq: 43430501 ACK#015
+Content-Length: 0#015
+Contact: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@72.53.173.177:1024>#015
+#015"
+b2bfull,2025-11-14T12:07:55.410874-08:00,info,1346912,SIP.TRANSP.MSG,,"sip_call_id=8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va;
+> Protocol: UDP
+> received from: 72.53.173.177:5060
+> received to:   72.53.173.177:1024
+> size: 769 bytes
+BYE sip:+16126766500@72.53.173.177:1024 SIP/2.0#015
+Record-Route: <sip:72.53.173.177;lr=on;ftag=f98da0d6>#015
+Via: SIP/2.0/UDP 72.53.173.177;branch=z9hG4bK3948.b11452a925e6e65604af5b80fefe2eaa.0#015
+Via: SIP/2.0/UDP 10.0.0.245:5102;rport=5102;received=104.193.152.2;branch=z9hG4bK3143676957#015
+Route: <sip:72.53.173.177;r2=on;lr=on;ftag=f98da0d6>#015
+Route: <sip:127.0.0.1;r2=on;lr=on;ftag=f98da0d6>#015
+From: ""Jenn Nagorski"" <sip:94252120@hpbx097.telecomsvc.com>;tag=3143535070#015
+To: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=f98da0d6#015
+Call-ID: 8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va#015
+CSeq: 2 BYE#015
+Contact: <sip:94252120@10.0.0.245:5102;alias=104.193.152.2~5102~1>#015
+Max-Forwards: 69#015
+User-Agent: Yealink SIP-T57W 96.86.107.8#015
+Content-Length: 0#015
+#015"
+b2bfull,2025-11-14T12:07:55.411069-08:00,info,1346910,SIP.TRANSP.MSG,,"sip_call_id=8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va;
+> Protocol: UDP
+> send from: 72.53.173.177:1024
+> send to:   72.53.173.177:5060
+> size: 641
+SIP/2.0 200 OK#015
+Record-Route: <sip:72.53.173.177;lr=on;ftag=f98da0d6>#015
+Via: SIP/2.0/UDP 72.53.173.177;branch=z9hG4bK3948.b11452a925e6e65604af5b80fefe2eaa.0#015
+Via: SIP/2.0/UDP 10.0.0.245:5102;rport=5102;received=104.193.152.2;branch=z9hG4bK3143676957#015
+Call-ID: 8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va#015
+CSeq: 2 BYE#015
+From: ""Jenn Nagorski"" <sip:94252120@hpbx097.telecomsvc.com>;tag=3143535070#015
+To: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@hpbx097.telecomsvc.com>;tag=f98da0d6#015
+Content-Length: 0#015
+Max-Forwards: 70#015
+Allow: INVITE,ACK,OPTIONS,BYE,CANCEL,REGISTER#015
+Contact: ""[SPAM]TWIN,FourPointO"" <sip:+16126766500@72.53.173.177:1024>#015
+#015"
+b2bfull,2025-11-14T12:07:55.411268-08:00,info,1346916,CALL,,"on_sip_task_die: to remove: 1074225503, left:1074225500, right: 1074225503, in progress: 0 tasks, (paging)active listeners: 0"
+b2bfull,2025-11-14T12:07:55.411287-08:00,info,1346916,CALL.FSM,,LEAVING STATE   : events::Established
+b2bfull,2025-11-14T12:07:55.411323-08:00,info,1346916,CALL.FSM,,ENTER TRANSITION: events::Established::sip_task_r_down()
+b2bfull,2025-11-14T12:07:55.411366-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_INFO : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; gid=e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:4:3; org_id=1162; leid=1428213; state=CS_FINISHED; from=+16126766500; from_dn=[SPAM]TWIN,FourPointO; from_device_id=; from_iacct=0; from_device_type=6; from_location=LOC_EXTERNAL; to=102; to_dn=Jenn Nagorski; to_device_id=94252120; to_iacct=21480; to_device_type=0; to_location=LOC_INTERNAL; audio=0; reason=RIGHT_LEG_DROPPED; call_type=0; x_feature=[call_type=1; spam_level=spam; hg_name=FourPointO; hg_client_name=[SPAM]TWIN CITIES,MN; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified_caller=1; cc_autoanswer=false; unknown_params[original_to_did:+19528732362,original_to_dn:FourPointO,original_to_account_id:21468]]; srtpp_jid=srtpp; diversion=[did=; display_name=; reason=; account_id=0]; from sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30; to sip_call_id=8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va;}  to=""(all)"" cmd_id=d60df721-d403-485d-ab04-5e8c5050b934;"
+b2bfull,2025-11-14T12:07:55.411499-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_HISTORY_DATA_MESSAGE : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; call_gid=e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:4:3; linked_call_id=; org_id=1162; org_leid=1428213; state=CS_FINISHED; is_video=false; from=[USER_DATA : sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30; number=+16126766500; dn=[SPAM]TWIN,FourPointO; acct_id=0; device_id=; device_type=6; sip_user_agent=AccessLine SIP Gateway/vco-2025.2.0]; to=[USER_DATA : sip_call_id=8c2a59c3-8fa3-4a75-ad35-7ae3cd4a68b5@hpbx097-1.va; number=102; dn=Jenn Nagorski; acct_id=21480; device_id=94252120; device_type=0; sip_user_agent=Yealink SIP-T57W 96.86.107.8]; start_time=2025-11-14T20:07:15Z; connect_time=2025-11-14T20:07:23Z; finish_time=2025-11-14T20:07:55Z; duration=32; reason=RIGHT_LEG_DROPPED; hg_xfer_account=21468; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified=1; ss_org_id=; spam_level=spam; call_type=0; diversion=[did=; display_name=; reason=; account_id=0]; x_feature=[call_type=1; spam_level=spam; hg_name=FourPointO; hg_client_name=[SPAM]TWIN CITIES,MN; ss_attestation=1; ss_orig_id=e673450e-7081-11eb-9439-0242ac130002; ss_verified_caller=1; cc_autoanswer=false; unknown_params[]]}  to=""(historian)"" cmd_id=dc5574e2-db63-48aa-bfdb-bccf1830608c;"
+b2bfull,2025-11-14T12:07:55.411539-08:00,info,1346916,CALL,,die: 
+b2bfull,2025-11-14T12:07:55.411555-08:00,info,1346916,CALL,,"signal_that_call_terminated: Send signal ""Call terminated"" to engine"
+b2bfull,2025-11-14T12:07:55.411571-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_INFO : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f; gid=; org_id=0; leid=; state=CS_TERMINATED; from=; from_dn=; from_device_id=; from_iacct=0; from_device_type=0; from_location=LOC_NONE; to=; to_dn=; to_device_id=; to_iacct=0; to_device_type=0; to_location=LOC_NONE; audio=0; reason=; call_type=0; x_feature=[call_type=0; spam_level=; hg_name=; hg_client_name=; ss_attestation=0; ss_orig_id=; ss_verified_caller=0; cc_autoanswer=false; unknown_params[]]; srtpp_jid=srtpp; diversion=[did=; display_name=; reason=; account_id=0]; from sip_call_id=; to sip_call_id=;}  to=""(all)"" cmd_id=dd4b7f8e-ba99-4eec-8cd4-b32a8d5e377c;"
+b2bfull,2025-11-14T12:07:55.411625-08:00,info,1346916,UMSCTL.PKT,,"Sending {CALL_TERMINATED_REPORT_MESSAGE : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f;}  to=""(historian, media)"" cmd_id=a12fbdb9-538c-4902-90fa-7cfe7c6677c4;"
+b2bfull,2025-11-14T12:07:55.411656-08:00,info,1346916,CALL.FSM,,EXIT TRANSITION : events::Established::sip_task_r_down()
+b2bfull,2025-11-14T12:07:55.411672-08:00,info,1346910,ENGINE,,erase_call_data: 
+b2bfull,2025-11-14T12:07:55.412206-08:00,info,1346916,CALL.FSM,,ENTER STATE     : events::Terminated
+b2bfull,2025-11-14T12:07:55.411688-08:00,info,1346910,ENGINE,,erase_call_data:  the last call for org id=1162 is finished
+b2bfull,2025-11-14T12:07:55.412238-08:00,info,1346916,CP,,dispose_call: deleting the call
+b2bfull,2025-11-14T12:07:55.412269-08:00,info,1346916,CALL,,drop_pickup_tasks: No tasks to drop
+b2bfull,2025-11-14T12:07:55.412299-08:00,info,1346916,UMSCTL.PKT,,"Sending {SESSION_DELETE_MESSAGE : call_id=1908add8-8b54-4ebc-a144-bf8b59bd438f;}  to=""(srtpp)"" cmd_id=f6facfd9-4276-4b1a-8323-3c6b5808c5f5;"
+b2bfull,2025-11-14T12:07:55.412351-08:00,info,1346916,CALL,,~call: finished
+b2bfull,2025-11-14T12:07:55.412411-08:00,info,1346916,CP,,dispose_call: DONE
+b2bfull,2025-11-14T12:07:55.412982-08:00,info,1346910,SIP.TRANSP.MSG,,"sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30;
+> Protocol: UDP
+> send from: 72.53.173.177:1024
+> send to:   72.53.173.177:5060
+> size: 634
+BYE sip:+16126766500@172.28.32.30:5070;alias=172.28.32.11~5060~1 SIP/2.0#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;branch=z9hG4bK9b3d0d67;rport=0#015
+CSeq: 3 BYE#015
+Call-ID: L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30#015
+From: <sip:+19528732362@172.28.32.11:5080;user=phone>;tag=6d7b0224#015
+To: ""TWIN CITIES,MN"" <sip:+16126766500@172.28.32.30:5070>;tag=a3ew7rac1c201e-L196-e28237515e5494c1#015
+Content-Length: 0#015
+Max-Forwards: 70#015
+Allow: INVITE,ACK,OPTIONS,BYE,CANCEL,REGISTER#015
+Route: <sip:72.53.173.177;lr=on;ftag=a3ew7rac1c201e-L196-e28237515e5494c1>, <sip:172.28.32.11:5060;lr>#015
+Contact: <sip:+19528732362@72.53.173.177:1024;user=phone>#015
+#015"
+b2bfull,2025-11-14T12:07:55.481892-08:00,info,1346912,SIP.TRANSP.MSG,,"sip_call_id=L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30;
+> Protocol: UDP
+> received from: 72.53.173.177:5060
+> received to:   72.53.173.177:1024
+> size: 547 bytes
+SIP/2.0 200 OK#015
+Via: SIP/2.0/UDP 72.53.173.177:1024;received=72.53.173.177;rport=1024;branch=z9hG4bK9b3d0d67#015
+Record-Route: <sip:72.53.173.177;lr=on;ftag=6d7b0224>#015
+From: <sip:+19528732362@172.28.32.11:5080;user=phone>;tag=6d7b0224#015
+To: ""TWIN CITIES,MN"" <sip:+16126766500@172.28.32.30:5070>;tag=a3ew7rac1c201e-L196-e28237515e5494c1#015
+Call-ID: L196-C1268126-a00ff1bcd8e1ed30.hpbx097@172.28.32.30#015
+CSeq: 3 BYE#015
+Server: AccessLine SIP Gateway/vco-2025.2.0#015
+P-AL-Trunk: hpbx097#015
+P-AL-GID: e2e3d3f7-9c4d-43ac-860b-024fcf4507a3:2:0#015
+Content-Length: 0#015
+#015"
+
